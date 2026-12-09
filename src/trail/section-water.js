@@ -35,7 +35,11 @@ export function sectionWaterMaterial(shoals=[]){
    float wake=riverWake(waterP);
    float foam=smoothstep(.35,.72,breakup)*wake*.82+smoothstep(.7,.88,breakup)*shore*.22;
    float curl=riverNoise(waterP*.31+vec2(0.,-riverTime*.08));
-   diffuseColor.rgb=mix(vec3(.035,.095,.09),vec3(.15,.26,.215),current*.72+shore*.28);
+   float shallows=smoothstep(.43,.99,abs(riverUv.x*2.-1.)+.16*(breakup-.5));
+   float pool=clamp(current*.83+curl*.17,0.,1.);
+   vec3 channel=mix(vec3(.005,.065,.089),vec3(.012,.285,.302),pool);
+   diffuseColor.rgb=mix(channel,vec3(.15,.32,.24)*(.66+.54*breakup),shallows);
+   foam+=smoothstep(.67,.9,breakup)*shallows*.23;
    diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.67,.74,.69),foam*(.55+curl*.45));
   `);
   shader.fragmentShader=shader.fragmentShader.replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
@@ -53,10 +57,10 @@ export function sectionWaterMaterial(shoals=[]){
     float riverFresnel=.02+.98*pow(1.-clamp(abs(dot(riverView,riverNormal)),0.,1.),5.);
     vec2 blur=vec2(.8/512.,.8/512.);vec3 localImage=texture2D(riverReflection,reflectionUv).rgb*.5;
     localImage+=(texture2D(riverReflection,reflectionUv+blur).rgb+texture2D(riverReflection,reflectionUv-blur).rgb)*.25;
-    outgoingLight=mix(outgoingLight,localImage,(.08+riverFresnel*.85)*riverReflectionStrength*reflectionEdge*(1.-foam*.85));
+    outgoingLight=mix(outgoingLight,localImage,(.15+riverFresnel*.79)*riverReflectionStrength*reflectionEdge*(1.-foam*.85));
    }
    #include <opaque_fragment>`);
  };
- material.customProgramCacheKey=()=> 'himachal-shoal-local-reflection-v3';
+ material.customProgramCacheKey=()=> 'himachal-shoal-local-reflection-v4';
  return material;
 }

@@ -14,9 +14,9 @@ export const HIMACHAL_SECTION=Object.freeze({id:'rock-river',groundSpacing:.65,b
 export const sectionRiverCentre=z=>22+Math.sin((z-130)/30)*.8;
 export const sectionWaterLevel=z=>9.4+(z-130)*.16;
 export function sectionRiverEdges(z){
- const centre=sectionRiverCentre(z),nearBridge=1-smooth((Math.abs(z-130)-4)/6),taper=smooth((z-110)/6)*smooth((205-z)/6);
+ const centre=sectionRiverCentre(z),nearBridge=1-smooth((Math.abs(z-130)-1)/4),taper=smooth((z-110)/6)*smooth((205-z)/6);
  const left=5.1+Math.sin(z*.23+.7)*.55+Math.sin(z*.61)*.28,right=5.1+Math.sin(z*.19+2.3)*.52+Math.sin(z*.53+.8)*.31;
- return {left:centre-(left+(6-left)*nearBridge)*taper,right:centre+(right+(6-right)*nearBridge)*taper};
+ return {left:centre-(left+(6-left)*nearBridge+.32*Math.sin(z*1.34)+.15*Math.cos(z*2.1))*taper,right:centre+(right+(6-right)*nearBridge+.33*Math.cos(z*1.11)+.13*Math.sin(z*2.25))*taper};
 }
 export function sectionWaterExclusion(x,z){return (z>108&&z<207&&Math.abs(x-sectionRiverCentre(z))<13)||(Math.abs(z-130)<8&&x>-14&&x<50);}
 // Fords of the play world: places where both banks are graded gently enough to drive in and out.
@@ -111,6 +111,41 @@ function timberMaterial(rail=false){
  }
  return material;
 }
+
+// Place wet boulders below the deck. Keep this visual layer
+// independent of the bridge and ford colliders.
+function dressBridgeBanks(root,world,strip){
+ const edge=strip.getAttribute('position'),pose=new T.Object3D();
+ const groups=[[],[]];
+ for(let side=0;side<2;side++){
+  const sign=side?1:-1;
+  for(let i=side;i<edge.count-2;i+=2){
+   if(Math.abs(edge.getZ(i)-130)>5.8)continue;
+   for(let k=0;k<2;k++){
+    const t=k*.5,seed=i*3.6+k*1.7;
+    const z=edge.getZ(i)*(1-t)+edge.getZ(i+2)*t;
+    const x=edge.getX(i)*(1-t)+edge.getX(i+2)*t+sign*(.32+.38*Math.cos(seed));
+    const water=edge.getY(i)*(1-t)+edge.getY(i+2)*t;
+    const base=world.height(x,z)-.25;
+    if(base>water)continue;
+    const h=water-base+.19+.15*Math.sin(seed*2),r=.78+.28*Math.cos(seed*1.8);
+    pose.position.set(x,base+h*.5,z);
+    pose.rotation.set(.1*Math.sin(seed),seed,.16*Math.cos(seed));
+    pose.scale.set(r*1.35,h,r);pose.updateMatrix();
+    groups[(Math.floor(i/2)+k)%groups.length].push(pose.matrix.clone());
+   }
+  }
+ }
+ groups.forEach((matrices,index)=>{
+  if(!matrices.length)return;
+  const material=rockMaterial("mountain");material.color.set("#756957");material.roughness=.72;
+  const mesh=new T.InstancedMesh(rockGeometry("bridge-stone-"+index),material,matrices.length);
+  mesh.name='BridgeBankStones'+index;
+  matrices.forEach((m,i)=>mesh.setMatrixAt(i,m));
+  mesh.receiveShadow=true;mesh.castShadow=true;root.add(mesh);
+ });
+}
+
 export function createHimachalSection(world,parent){
  if(!world.himachalSection)return null;const root=new T.Group();root.name='HimachalRockRiverSection';parent.add(root);
  const props=world.sectionProps||[],dummy=new T.Object3D();
@@ -142,6 +177,7 @@ export function createHimachalSection(world,parent){
  const pos=[],uv=[],indices=[],r=HIMACHAL_SECTION.river,n=80;
  for(let i=0;i<=n;i++){const z=r.minZ+(r.maxZ-r.minZ)*i/n,y=sectionWaterLevel(z),edges=sectionRiverEdges(z);pos.push(edges.left,y,z,edges.right,y,z);uv.push(0,i*.3,1,i*.3);if(i<n){const a=i*2;indices.push(a,a+2,a+1,a+1,a+2,a+3);}}
  const geometry=new T.BufferGeometry();geometry.setAttribute('position',new T.Float32BufferAttribute(pos,3));geometry.setAttribute('uv',new T.Float32BufferAttribute(uv,2));geometry.setIndex(indices);geometry.computeVertexNormals();
+ dressBridgeBanks(root,world,geometry);
  const waterMaterial=sectionWaterMaterial(props.filter(p=>p.shoal));
  const water=new T.Mesh(geometry,waterMaterial);water.name='SectionClosedRiverWater';water.receiveShadow=true;water.onBeforeRender=()=>{waterMaterial.userData.flowTime.value=performance.now()/1000;};root.add(water);
  attachRiverReflection(water,{origin:new T.Vector3(r.centerX,sectionWaterLevel(130),130),normal:new T.Vector3(0,1,-r.grade)});return root;
