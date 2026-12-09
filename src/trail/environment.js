@@ -425,21 +425,27 @@ function addDistantLandscape(world,parent){
    `+shader.fragmentShader;
    shader.fragmentShader=shader.fragmentShader.replace('#include <color_fragment>',`#include <color_fragment>
     float slope=1.0-abs(normalize(ridgeNormal).y);
-    float strata=.7+ridgeNoise(ridgePosition.xz*.12)*.35+ridgeNoise(ridgePosition.xz*.65)*.12;
+    vec3 weights=pow(abs(normalize(ridgeNormal)),vec3(4.0));
+    weights/=max(.001,dot(weights,vec3(1.0)));
+    float fractures=ridgeNoise(ridgePosition.xz*.046+ridgePosition.y*.023);
+    float strata=.56+fractures*.54+ridgeNoise(vec2(ridgePosition.x+ridgePosition.z,ridgePosition.y*3.7)*.17+fractures)*.29;
     #ifdef USE_MAP
-     vec3 crag=texture2D(map,vec2(ridgePosition.x+ridgePosition.z*.4,ridgePosition.y)*.09).rgb;
+     vec3 crag=texture2D(map,ridgePosition.yz*.061).rgb*weights.x
+       +texture2D(map,ridgePosition.xz*.061).rgb*weights.y
+       +texture2D(map,ridgePosition.xy*.061).rgb*weights.z;
      strata*=.65+dot(crag,vec3(.2126,.7152,.0722))*.85;
     #endif
-    float rock=smoothstep(.16,.48,slope);
+    float rock=smoothstep(.09,.43,slope+fractures*.1);
     diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.2,.2,.185)*strata,rock*.8);
     float woodland=smoothstep(.34,.58,ridgeNoise(ridgePosition.xz*.018))* (1.0-smoothstep(.25,.5,slope));
     vec3 forest=vec3(.063,.095,.045)*(.72+ridgeNoise(ridgePosition.xz*.11)*.62);
     diffuseColor.rgb=mix(diffuseColor.rgb,forest,woodland*.68);
-    float distanceHaze=smoothstep(380.0,1500.0,length(vViewPosition));
+    diffuseColor.rgb*=.76+.41*fractures+.14*ridgeNoise(ridgePosition.xz*.2);
+    float distanceHaze=smoothstep(180.0,1300.0,length(vViewPosition));
     diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.12,.19,.24),distanceHaze*.32);
    `);
   };
-  material.customProgramCacheKey=()=> 'himachal-ridgeline-v3';
+  material.customProgramCacheKey=()=> 'himachal-ridgeline-v4';
  }
  const distant=new T.Mesh(geometry,material);distant.name='DistantLandform';
  if(mountain)distant.userData.elevation={source:'SRTM N32E077 via Mapzen',scale:extent*2/HIMACHAL_ELEVATION.widthMeters,playable:false};
