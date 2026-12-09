@@ -14,9 +14,9 @@ export const HIMACHAL_SECTION=Object.freeze({id:'rock-river',groundSpacing:.65,b
 export const sectionRiverCentre=z=>22+Math.sin((z-130)/30)*.8;
 export const sectionWaterLevel=z=>9.4+(z-130)*.16;
 export function sectionRiverEdges(z){
- const centre=sectionRiverCentre(z),nearBridge=1-smooth((Math.abs(z-130)-4)/6),taper=smooth((z-110)/6)*smooth((205-z)/6);
+ const centre=sectionRiverCentre(z),nearBridge=1-smooth((Math.abs(z-130)-1)/4),taper=smooth((z-110)/6)*smooth((205-z)/6);
  const left=5.1+Math.sin(z*.23+.7)*.55+Math.sin(z*.61)*.28,right=5.1+Math.sin(z*.19+2.3)*.52+Math.sin(z*.53+.8)*.31;
- return {left:centre-(left+(6-left)*nearBridge)*taper,right:centre+(right+(6-right)*nearBridge)*taper};
+ return {left:centre-(left+(6-left)*nearBridge+.32*Math.sin(z*1.34)+.15*Math.cos(z*2.1))*taper,right:centre+(right+(6-right)*nearBridge+.33*Math.cos(z*1.11)+.13*Math.sin(z*2.25))*taper};
 }
 export function sectionWaterExclusion(x,z){return (z>108&&z<207&&Math.abs(x-sectionRiverCentre(z))<13)||(Math.abs(z-130)<8&&x>-14&&x<50);}
 // Fords of the play world: places where both banks are graded gently enough to drive in and out.
