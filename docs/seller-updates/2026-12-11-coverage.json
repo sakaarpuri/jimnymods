@@ -1,0 +1,2472 @@
+{
+  "method": "Supplier businesses deduplicated by website and known aliases. Fitting rows counted separately; cross-listed suppliers count once. Dealer networks, service-only rows, unverified contacts and rows without official URLs are excluded from the additional-fitting-business count. Existing Amazon is one business, no new marketplace alias is counted.",
+  "before": {
+    "supplierCount": 43,
+    "byCountry": {
+      "IN": 20,
+      "AU": 3,
+      "JP": 4,
+      "CL": 3,
+      "GB": 4,
+      "ZA": 3,
+      "NZ": 2,
+      "ID": 1,
+      "BR": 2,
+      "MX": 1
+    },
+    "suppliers": [
+      {
+        "id": "maruti",
+        "name": "Maruti Suzuki Genuine Accessories",
+        "coverage": "India",
+        "type": "official",
+        "tag": "Official accessories",
+        "desc": "OEM Jimny accessories with published part numbers and MRPs. Useful for mats, seat covers, visors, baskets and warranty-conscious upgrades.",
+        "web": "https://www.marutisuzuki.com/genuine-accessories/jimny-accessories",
+        "match": [
+          "marutisuzuki.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "autostylenn",
+        "name": "Auto Stylenn / Jimny 4x4 Products",
+        "coverage": "New Delhi · ships online",
+        "type": "specialist",
+        "tag": "Jimny specialist",
+        "desc": "Jimny-focused grilles, lights, bumpers, ladders, trim and cosmetic accessories. Confirm stock, finish and fitting before payment.",
+        "web": "https://jimny4x4product.com/",
+        "match": [
+          "jimny4x4product.com",
+          "autostylenn.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "bimbra",
+        "name": "Bimbra 4x4",
+        "coverage": "Gurugram · pan-India enquiries",
+        "type": "specialist",
+        "tag": "4x4 specialist",
+        "desc": "Jimny and off-road equipment including suspension, snorkels, racks, protection and recovery systems, with workshop fitting available.",
+        "web": "https://bimbra.in/",
+        "match": [
+          "bimbra.in",
+          "bimbra4x4.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "azad",
+        "name": "Azad 4x4",
+        "coverage": "Ghaziabad · online store",
+        "type": "specialist",
+        "tag": "4x4 manufacturer and store",
+        "desc": "Official online categories for Jimny body kits, bumpers, grilles, protection, snorkels, carriers, ladders, suspension and lights.",
+        "web": "https://azad4x4.com/Shop",
+        "match": [
+          "azad4x4.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "prad",
+        "name": "PRAD 4x4",
+        "coverage": "Bengaluru · ships online",
+        "type": "specialist",
+        "tag": "Fabricated 4x4 equipment",
+        "desc": "Indian-made Jimny roof racks, bumpers, rock sliders, snorkels and underbody protection with product-specific listings.",
+        "web": "https://shop.prad4x4.com/collections/maruti-suzuki-jimny",
+        "match": [
+          "prad4x4.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "essarr",
+        "name": "ESSARR 4x4 / Auto Tarun",
+        "coverage": "Bengaluru and Satara · pan-India",
+        "type": "specialist",
+        "tag": "Parts network",
+        "desc": "Gypsy and Jimny-oriented parts network. Ask the branch to confirm current Jimny stock, shipping and fitting support.",
+        "web": "https://www.autotarun.com/",
+        "match": [
+          "autotarun.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "motormode",
+        "name": "Motormode",
+        "coverage": "Mumbai · online enquiries",
+        "type": "specialist",
+        "tag": "Accessory retailer",
+        "desc": "Off-road and touring accessories with professional fitment support. Confirm the exact Jimny SKU before ordering.",
+        "web": "https://www.motormode.in/",
+        "match": [
+          "motormode.in"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon India",
+        "coverage": "India",
+        "type": "marketplace",
+        "tag": "Marketplace",
+        "desc": "Broad selection and easy delivery, but listings vary in quality. Check seller rating, return eligibility, dimensions and verified buyer photos.",
+        "web": "https://www.amazon.in/s?k=maruti+suzuki+jimny+accessories",
+        "match": [
+          "amazon.in"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "carzoein",
+        "country": "IN",
+        "name": "Carzoe",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Perinthalmanna · delivery across Kerala",
+        "tag": "Jimny floor mats",
+        "desc": "GFX Life Long mats have separate automatic and manual listings.",
+        "web": "https://carzoe.in/collections/maruti-suzuki-jimny",
+        "match": [
+          "carzoe.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://carzoe.in/pages/contact",
+          "https://carzoe.in/products/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-automatic-2023-onwards",
+          "https://carzoe.in/products/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-manual-2023-onwards"
+        ],
+        "city": "Perinthalmanna",
+        "region": "Kerala"
+      },
+      {
+        "id": "siplin",
+        "country": "IN",
+        "name": "SIPL Automotive",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Delhi corporate office · Sonipat manufacturing unit",
+        "tag": "Transmission-specific floor mats",
+        "desc": "DLM mats are listed separately for automatic and manual Jimnys.",
+        "web": "https://siplautomotives.com/collections/suzuki-jimny-accessories",
+        "match": [
+          "siplautomotives.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://siplautomotives.com/pages/sipl-contact-us",
+          "https://siplautomotives.com/products/tpe-floor-mats-for-suzuki-jimny-auto-2023-onwards",
+          "https://siplautomotives.com/products/tpe-floor-mats-for-suzuki-jimny-manual-2023-onwards"
+        ],
+        "city": "Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "nerdcartin",
+        "country": "IN",
+        "name": "Nerdcart",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Online · shipping across India",
+        "tag": "3D-printed cabin storage",
+        "desc": "Jimny door pockets and convertible cup-holder trays. Check the side and attachment points.",
+        "web": "https://nerdcart.in/collections/car-accessories",
+        "match": [
+          "nerdcart.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://nerdcart.in/policies/contact-information",
+          "https://nerdcart.in/products/suzuki-jimny-door-handle-pocket-set-of-2",
+          "https://nerdcart.in/products/suzuki-jimny-convertible-tray-with-cupholder"
+        ]
+      },
+      {
+        "id": "drivein",
+        "country": "IN",
+        "name": "DriveStylish",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Rama Road, Delhi · online",
+        "tag": "Jimny centre armrest",
+        "desc": "Centre armrest listing includes a delivery PIN-code checker.",
+        "web": "https://drivestylish.com/products/armrest-for-maruti-suzuki-jimny",
+        "match": [
+          "drivestylish.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://drivestylish.com/pages/contact",
+          "https://drivestylish.com/products/armrest-for-maruti-suzuki-jimny"
+        ],
+        "city": "Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "elpisin",
+        "country": "IN",
+        "name": "Elpis",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Okhla, New Delhi · pan-India delivery",
+        "tag": "Carmate phone and drink holders",
+        "desc": "Jimny-specific Carmate holders. Check mounting position and body compatibility.",
+        "web": "https://shopelpis.com/products/smartphone-holder-jimny-nz824",
+        "match": [
+          "shopelpis.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://shopelpis.com/collections/jimny-accessories",
+          "https://shopelpis.com/products/smartphone-holder-jimny-nz824",
+          "https://shopelpis.com/products/drink-holder-for-jimny-car-ac-drink-holder-beverages-holder-for-car"
+        ],
+        "city": "New Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "autoglamin",
+        "country": "IN",
+        "name": "AutoGlam",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Mayur Vihar, Delhi · online",
+        "tag": "Cabin and exterior accessories",
+        "desc": "Lists a black centre armrest for the Jimny, reference AGMSJ49AR.",
+        "web": "https://autoglam.in/collections/jimny",
+        "match": [
+          "autoglam.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://autoglam.in/pages/contact-us",
+          "https://autoglam.in/products/maruti-suzuki-jimny-armrest-color-black-agmsj49ar"
+        ],
+        "city": "Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "nunkunin",
+        "country": "IN",
+        "name": "Nunkun 4x4",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Jodhpur warehouse · online",
+        "tag": "Five-door centre armrest",
+        "desc": "The seller explicitly identifies the five-door Jimny and both transmissions. Confirm availability.",
+        "web": "https://www.nunkun4x4.com/products/hand-rest-for-jimny",
+        "match": [
+          "nunkun4x4.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://www.nunkun4x4.com/policies/contact-information",
+          "https://www.nunkun4x4.com/products/hand-rest-for-jimny"
+        ],
+        "city": "Jodhpur",
+        "region": "Rajasthan"
+      },
+      {
+        "id": "garagein",
+        "country": "IN",
+        "name": "Garage100",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Hoskote · Bengaluru area",
+        "tag": "Jimny cabin trays and touring equipment",
+        "desc": "The catalogue lists a dashboard tray under Maruti Jimny.",
+        "web": "https://garage100.in/product-tag/maruti-jimny/",
+        "match": [
+          "garage100.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://garage100.in/contact/",
+          "https://garage100.in/product/dashboard-tray/"
+        ],
+        "city": "Hoskote",
+        "region": "Karnataka"
+      },
+      {
+        "id": "swastikin",
+        "country": "IN",
+        "name": "Swastik Fabs",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Bengaluru shop and workshop",
+        "tag": "4×4 equipment and fitting",
+        "desc": "Jimny Rocky front bumper and off-road accessories. Enquire about installation for the exact product.",
+        "web": "https://swastikfabs.in/suzuki-jimny-rocky-front-bumper",
+        "match": [
+          "swastikfabs.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://swastikfabs.in/4x4-accessories-store-bangalore/"
+        ],
+        "city": "Bengaluru",
+        "region": "Karnataka"
+      },
+      {
+        "id": "mafiain",
+        "country": "IN",
+        "name": "Mafia Spec",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Mulakuzha · shipping across India",
+        "tag": "Jimny snorkels and 4×4 accessories",
+        "desc": "Lists a Type-A Jimny snorkel and offers installation support for selected upgrades. Confirm the specific job.",
+        "web": "https://www.mafiaspec.in/product/snorkel-type-a-for-suzuki-jimny-no-drill-installation/",
+        "match": [
+          "mafiaspec.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://www.mafiaspec.in/home/"
+        ],
+        "city": "Mulakuzha",
+        "region": "Kerala"
+      },
+      {
+        "id": "armoro",
+        "country": "IN",
+        "name": "ARMORO",
+        "coverage": "Indore retail contact · online delivery across India",
+        "city": "Indore",
+        "region": "Madhya Pradesh",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "Canvas cabin storage & organisers",
+        "desc": "Jimny AT console organisers, seat-back storage and cabin accessories. The brand lists an Indore retail contact and Indian online delivery. Confirm branch stock, transmission and mounting; installation is not established by this listing.",
+        "web": "https://armoro.com/collections/suzuki-jimny-accessories",
+        "match": [
+          "armoro.com"
+        ],
+        "checked": "2026-11-13",
+        "sources": [
+          "https://armoro.com/pages/store-locator",
+          "https://armoro.com/products/jimny-center-console-organizer"
+        ]
+      },
+      {
+        "id": "futurz4x4",
+        "country": "IN",
+        "name": "Futurz 4x4",
+        "coverage": "Mumbai · online across India",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "Jimny accessories supplier",
+        "desc": "Jimny-specific suspension, protection, lighting and interior catalogue. The business also publishes Mumbai fitment services; request a separate installed quote and confirm road-use requirements.",
+        "web": "https://futurz4x4.in/pages/jimny-accessories",
+        "match": [
+          "futurz4x4.in"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "jimnyhype",
+        "country": "AU",
+        "name": "JimnyHype",
+        "coverage": "Brisbane-based · online only",
+        "type": "specialist",
+        "role": "online-supplier",
+        "tag": "Online Jimny accessories seller",
+        "desc": "Online Jimny accessories seller. Its contact page states there is no retail store or warehouse pickup; this listing does not offer installation. Confirm body style and destination delivery.",
+        "web": "https://jimnyhype.com/contact-us/",
+        "match": [
+          "jimnyhype.com"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "jaos",
+        "country": "JP",
+        "name": "JAOS",
+        "coverage": "Japan · manufacturer catalogue",
+        "type": "specialist",
+        "role": "manufacturer",
+        "tag": "Body equipment & suspension manufacturer",
+        "desc": "Manufacturer catalogue organised by chassis and product type. Match JB74 Sierra or JC74 Nomade rather than assuming JB64 kei parts fit; ordering and installation require separate confirmation.",
+        "web": "https://www.jaos.co.jp/product/type_search/jimny/bumper/",
+        "match": [
+          "jaos.co.jp"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "4x4engineering",
+        "country": "JP",
+        "name": "4x4 Engineering Service",
+        "coverage": "Japan · manufacturer & dealer enquiries",
+        "type": "specialist",
+        "role": "manufacturer",
+        "tag": "Wheel & suspension manufacturer",
+        "desc": "Vehicle matching separates Jimny, Jimny Sierra and Jimny Nomade. Check the exact chassis, wheel dimensions and suspension kit before ordering; this is a manufacturer resource, not a fitting booking.",
+        "web": "https://www.4x4es.co.jp/en/matching/",
+        "match": [
+          "4x4es.co.jp"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "tresmotorsports",
+        "country": "CL",
+        "name": "TresMotorSports",
+        "coverage": "Chile · online supplier",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "4×4 suspension & equipment supplier",
+        "desc": "Published Jimny equipment includes five-door suspension options. Confirm the precise kit, delivery and installer separately; the advertised future nationwide workshop network is not treated as an existing fitting service.",
+        "web": "https://tresmotorsports.cl/",
+        "match": [
+          "tresmotorsports.cl"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "streettracklife",
+        "country": "GB",
+        "name": "STREET TRACK LIFE / JIMNYSTYLE",
+        "coverage": "Holmes Chapel · UK & overseas delivery enquiries",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "Jimny parts & styling supplier",
+        "desc": "Jimny parts, wheels, suspension and styling catalogue. The company also publishes fitting services in Cheshire; check body style, installation scope and destination shipping separately.",
+        "web": "https://jimnystyle.com/pages/js-home",
+        "match": [
+          "jimnystyle.com",
+          "streettracklife.com"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "stedi",
+        "country": "AU",
+        "name": "STEDI",
+        "coverage": "Australia · online & dealers",
+        "type": "specialist",
+        "tag": "Lighting manufacturer",
+        "desc": "Auxiliary lighting, wiring and vehicle-specific adaptors. Universal lamps require suitable mounts and local road-use checks.",
+        "web": "https://www.stedi.com.au/",
+        "match": [
+          "stedi.com.au"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "jimsa",
+        "country": "ZA",
+        "name": "JimSA",
+        "coverage": "South Africa · online",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Separate body-specific listings, local protection equipment and camping accessories. Confirm fitment and delivery with the seller.",
+        "web": "https://www.jimsa.co.za/",
+        "match": [
+          "jimsa.co.za"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "damd",
+        "country": "JP",
+        "name": "DAMD",
+        "coverage": "Japan · parts & dealer enquiries",
+        "type": "specialist",
+        "tag": "Body styling manufacturer",
+        "desc": "Sierra JB74 and Nomade JC74 styling ranges. Kits, painting and fitting are separate questions; do not substitute JB64 kei parts.",
+        "web": "https://www.damd.co.jp/products/suzuki/",
+        "match": [
+          "damd.co.jp"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "skinnyjim",
+        "country": "NZ",
+        "name": "Skinny Jim",
+        "coverage": "New Zealand · online",
+        "type": "specialist",
+        "tag": "Lightweight Jimny equipment",
+        "desc": "New Zealand-made racks and interior equipment, with model-specific products. Confirm body style, roof loads and destination shipping.",
+        "web": "https://www.skinny-jim.com/shop",
+        "match": [
+          "skinny-jim.com"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "suzukiid",
+        "country": "ID",
+        "name": "Suzuki Indonesia Genuine Accessories",
+        "coverage": "Indonesia · dealer network",
+        "type": "official",
+        "tag": "Official Jimny accessories",
+        "desc": "Published Jimny accessory part numbers and local dealer support. Request written body-style compatibility and a fitted quote.",
+        "web": "https://www.suzuki.co.id/aksesori/jimny",
+        "match": [
+          "suzuki.co.id"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "jimneiros",
+        "country": "BR",
+        "name": "Jimneiros Store",
+        "coverage": "Brazil · online",
+        "type": "specialist",
+        "tag": "Suzuki / Jimny parts seller",
+        "desc": "Parts for several Jimny generations. Many listings are for the older 1.3; only order after Sierra/chassis confirmation.",
+        "web": "https://www.jimneiros.com.br/",
+        "match": [
+          "jimneiros.com.br"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "buffalo4x4",
+        "country": "BR",
+        "name": "Buffalo 4x4",
+        "coverage": "Brazil · online",
+        "type": "specialist",
+        "tag": "Camping & Suzuki equipment",
+        "desc": "Published Suzuki equipment and camping products. Ask which Jimny generation each table, carrier or mount suits.",
+        "web": "https://www.buffalo4x4.com.br/",
+        "match": [
+          "buffalo4x4.com.br"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "arbuk",
+        "country": "GB",
+        "name": "ARB UK",
+        "coverage": "United Kingdom",
+        "type": "specialist",
+        "tag": "4×4 equipment & fitting enquiries",
+        "desc": "Equipment supplier with a published fitting service. Confirm that the precise kit is offered for your Jimny.",
+        "web": "https://www.arb4x4.co.uk/services/fitting",
+        "match": [
+          "arb4x4.co.uk"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "ozjimny",
+        "country": "AU",
+        "name": "OZ Jimny",
+        "coverage": "Australia · online",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Separate three-door and Jimny XL ranges. Check the listing’s body style and shipping destination.",
+        "web": "https://ozjimny.com/",
+        "match": [
+          "ozjimny.com"
+        ]
+      },
+      {
+        "id": "apio",
+        "country": "JP",
+        "name": "APIO",
+        "coverage": "Japan · pro shop & parts",
+        "type": "specialist",
+        "tag": "Jimny specialist",
+        "desc": "Jimny parts and complete build ideas. Match the product to JB74, JB64 or JC74; these are not interchangeable.",
+        "web": "https://www.apio.jp/parts/",
+        "match": [
+          "apio.jp"
+        ]
+      },
+      {
+        "id": "dessol",
+        "country": "ZA",
+        "name": "Des Sol",
+        "coverage": "South Africa",
+        "type": "specialist",
+        "tag": "Parts & fitment network",
+        "desc": "Jimny equipment with a published regional fitment-centre directory.",
+        "web": "https://des-sol.co.za/",
+        "match": [
+          "des-sol.co.za"
+        ]
+      },
+      {
+        "id": "jimnyworx",
+        "country": "ZA",
+        "name": "JimnyworX SA",
+        "coverage": "Cape Town · South Africa",
+        "type": "specialist",
+        "tag": "Seller & fitment centre",
+        "desc": "Jimny accessories, online shop and fitting support. Ask for a written vehicle-specific quote.",
+        "web": "https://www.jimnyworxsa.co.za/",
+        "match": [
+          "jimnyworxsa.co.za"
+        ]
+      },
+      {
+        "id": "suzukimx",
+        "country": "MX",
+        "name": "Suzuki Mexico Store",
+        "coverage": "Mexico",
+        "type": "official",
+        "tag": "Official accessories",
+        "desc": "Start with the local official catalogue; confirm the exact Jimny version with the dealer.",
+        "web": "https://store.suzuki.com.mx/",
+        "match": [
+          "store.suzuki.com.mx"
+        ]
+      },
+      {
+        "id": "jimnystorecl",
+        "country": "CL",
+        "name": "Jimny Store Chile",
+        "coverage": "Santiago · Chile",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Jimny accessories and equipment. Confirm model, dimensions and delivery before ordering.",
+        "web": "https://jimnystore.cl/",
+        "match": [
+          "jimnystore.cl"
+        ]
+      },
+      {
+        "id": "arbchile",
+        "country": "CL",
+        "name": "ARB Chile",
+        "coverage": "Chile",
+        "type": "specialist",
+        "tag": "4×4 equipment seller",
+        "desc": "4×4 equipment and Jimny suspension options. Ask which local installer supports your exact kit.",
+        "web": "https://arbchile.com/",
+        "match": [
+          "arbchile.com"
+        ]
+      },
+      {
+        "id": "jimnybits",
+        "country": "GB",
+        "name": "Jimnybits",
+        "coverage": "United Kingdom · overseas delivery enquiries",
+        "type": "specialist",
+        "tag": "Suzuki parts specialist",
+        "desc": "Parts across several Suzuki generations. Choose current-generation Jimny products and confirm body-specific fitment.",
+        "web": "https://www.jimnybits.com/",
+        "match": [
+          "jimnybits.com"
+        ]
+      },
+      {
+        "id": "bigjimny",
+        "country": "GB",
+        "name": "BigJimny Shop",
+        "coverage": "United Kingdom",
+        "type": "specialist",
+        "tag": "Owner community & parts",
+        "desc": "Owner-led technical knowledge and a parts shop. Confirm the generation and part number.",
+        "web": "https://www.bigjimny.com/",
+        "match": [
+          "bigjimny.com"
+        ]
+      },
+      {
+        "id": "jimnynz",
+        "country": "NZ",
+        "name": "Jimny NZ",
+        "coverage": "Christchurch · New Zealand",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Local Jimny accessories shop. Ask about delivery, installation and the exact three-door / five-door application.",
+        "web": "https://shop.jimny.co.nz/",
+        "match": [
+          "shop.jimny.co.nz"
+        ]
+      }
+    ],
+    "additionalFittingBusinesses": [
+      {
+        "name": "BigDaddy Customs",
+        "city": "Delhi NCR & Bengaluru",
+        "region": "Delhi NCR",
+        "tag": "Specialist builder",
+        "desc": "Full custom builds, wraps, interiors and accessory fitment for SUVs including the Jimny.",
+        "q": "BigDaddy Customs",
+        "web": "https://www.bigdaddycustoms.com",
+        "country": "IN"
+      },
+      {
+        "name": "Performance Auto",
+        "city": "Sector 2, Noida",
+        "region": "Delhi NCR",
+        "tag": "Published Jimny builder",
+        "desc": "Established custom workshop whose official site documents its Project Jimny+ build, including suspension, bumpers, wheels, rack and interior work.",
+        "q": "Performance Auto D 48 Sector 2 Noida",
+        "web": "https://www.performanceauto.in/",
+        "country": "IN"
+      },
+      {
+        "country": "MX",
+        "name": "Calidad y Servicio Automotriz",
+        "city": "Mexico City",
+        "region": "CDMX",
+        "tag": "Accessory sales & installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "Publishes Jimny accessories and installation services at its Mexico City business. Confirm body style, wiring, current address, available products and the complete fitted price before travelling.",
+        "q": "Calidad y Servicio Automotriz Anaxagoras 329 Mexico City",
+        "web": "https://calidadyservicio.com/",
+        "checked": "2026-10-22"
+      }
+    ],
+    "combinedDistinctBusinesses": 46,
+    "shops": [
+      {
+        "name": "Bimbra 4x4",
+        "city": "Udyog Vihar, Gurugram",
+        "region": "Delhi NCR",
+        "tag": "Verified specialist",
+        "desc": "ARB-authorised fitment centre for suspension, protection, racks, recovery gear, snorkels and expedition builds.",
+        "q": "Bimbra 4x4 Udyog Vihar Gurugram",
+        "web": "https://www.bimbra4x4.com",
+        "country": "IN"
+      },
+      {
+        "name": "Auto Stylenn / Jimny 4x4 Products",
+        "city": "Kalkaji, New Delhi",
+        "region": "Delhi NCR",
+        "tag": "Jimny specialist",
+        "desc": "Jimny-focused parts studio with grilles, lights, bumpers, ladders and cosmetic accessories; contact them to confirm workshop fitment.",
+        "q": "Auto Stylenn Kalkaji New Delhi",
+        "web": "https://jimny4x4product.com",
+        "country": "IN"
+      },
+      {
+        "name": "Azad 4x4",
+        "city": "Tronica City, Ghaziabad",
+        "region": "Delhi NCR",
+        "tag": "Verified 4x4 workshop",
+        "desc": "Official workshop and online store for Jimny bumpers, protection, grilles, snorkels, roof carriers, suspension and lighting.",
+        "q": "Azad 4x4 Tronica City Ghaziabad",
+        "web": "https://www.azad4x4.com",
+        "country": "IN"
+      },
+      {
+        "name": "BigDaddy Customs",
+        "city": "Delhi NCR & Bengaluru",
+        "region": "Delhi NCR",
+        "tag": "Specialist builder",
+        "desc": "Full custom builds, wraps, interiors and accessory fitment for SUVs including the Jimny.",
+        "q": "BigDaddy Customs",
+        "web": "https://www.bigdaddycustoms.com",
+        "country": "IN"
+      },
+      {
+        "name": "Motormode",
+        "city": "Mumbai, Maharashtra",
+        "tag": "Specialist builder",
+        "desc": "Accessory retail & professional fitment studio for off-road and touring gear.",
+        "q": "Motormode Mumbai",
+        "web": "https://www.motormode.in",
+        "country": "IN"
+      },
+      {
+        "name": "Red Dirt Offroad",
+        "city": "Bengaluru, Karnataka",
+        "tag": "Specialist builder",
+        "desc": "Off-road accessories, suspension work and trail prep for 4x4s.",
+        "q": "Red Dirt Offroad Bangalore",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "PRAD 4x4",
+        "city": "Bengaluru, Karnataka",
+        "tag": "Verified manufacturer",
+        "desc": "Designs and fits Jimny bumpers, roof racks, rock sliders, snorkels and underbody protection at its workshop.",
+        "q": "PRAD 4x4 Bengaluru",
+        "web": "https://shop.prad4x4.com/collections/maruti-suzuki-jimny",
+        "country": "IN"
+      },
+      {
+        "name": "ESSARR 4x4 / Auto Tarun",
+        "city": "Bengaluru & Satara",
+        "tag": "Verified parts network",
+        "desc": "Gypsy and Jimny parts network with Bengaluru-area branches, a Satara branch and pan-India ordering; confirm complex fitting by branch.",
+        "q": "ESSARR 4x4 Auto Tarun Kengeri Bengaluru",
+        "web": "https://www.autotarun.com",
+        "country": "IN"
+      },
+      {
+        "name": "AutoPsyche",
+        "city": "Delhi NCR",
+        "region": "Delhi NCR",
+        "tag": "Unverified — call first",
+        "desc": "Custom builds, wraps and accessory fitment studio known in the NCR modding scene.",
+        "q": "AutoPsyche Delhi NCR",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "SD Offroaders",
+        "city": "Jalandhar, Punjab",
+        "tag": "Unverified — call first",
+        "desc": "Gypsy and 4x4 build specialists — suspension, bumpers and expedition prep.",
+        "q": "SD Offroaders Jalandhar",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Performance Auto",
+        "city": "Sector 2, Noida",
+        "region": "Delhi NCR",
+        "tag": "Published Jimny builder",
+        "desc": "Established custom workshop whose official site documents its Project Jimny+ build, including suspension, bumpers, wheels, rack and interior work.",
+        "q": "Performance Auto D 48 Sector 2 Noida",
+        "web": "https://www.performanceauto.in/",
+        "country": "IN"
+      },
+      {
+        "name": "The Custom Garage",
+        "city": "Manesar, Gurugram",
+        "region": "Delhi NCR",
+        "tag": "Unverified — call first",
+        "desc": "General modification studio advertising wraps, PPF, audio and accessories. Confirm Jimny experience and exact fitting process before booking.",
+        "q": "The Custom Garage Manesar Gurugram",
+        "web": "https://thecustomgarage.in/",
+        "country": "IN"
+      },
+      {
+        "name": "Royal Car Shingar",
+        "city": "Gurugram",
+        "region": "Delhi NCR",
+        "tag": "Unverified — call first",
+        "desc": "Car-accessory and audio studio in Gurugram. Confirm Jimny-specific product compatibility and no-cut wiring before installation.",
+        "q": "Royal Car Shingar Gurugram",
+        "web": "https://royalcarshingar.online/",
+        "country": "IN"
+      },
+      {
+        "name": "Karol Bagh Auto Market",
+        "city": "New Delhi",
+        "region": "Delhi NCR",
+        "tag": "Accessories market",
+        "desc": "Delhi's classic accessories strip — dozens of shops for lights, racks, interiors; same-day fitment common.",
+        "q": "Karol Bagh car accessories market Delhi",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Ranigunj Auto Market",
+        "city": "Secunderabad, Hyderabad",
+        "tag": "Accessories market",
+        "desc": "Hyderabad's auto parts and accessories hub — compare several fitters in one walk.",
+        "q": "Ranigunj auto parts market Secunderabad",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Pudupet Auto Market",
+        "city": "Chennai, Tamil Nadu",
+        "tag": "Accessories market",
+        "desc": "Chennai's dense auto parts quarter — accessories, seat work, lighting and fabrication.",
+        "q": "Pudupet auto parts market Chennai",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "JC Road Accessories Row",
+        "city": "Bengaluru, Karnataka",
+        "tag": "Accessories market",
+        "desc": "Bengaluru's accessory street — audio, seat covers, racks and general fitment shops side by side.",
+        "q": "JC Road car accessories Bangalore",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Mallick Bazar",
+        "city": "Kolkata, West Bengal",
+        "tag": "Accessories market",
+        "desc": "Eastern India's biggest auto parts bazaar — parts sourcing and budget fitment.",
+        "q": "Mallick Bazar auto parts Kolkata",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "country": "IN",
+        "name": "Swastik Fabs workshop",
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "tag": "Accessory installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "Workshop advertises installation. Confirm the specific Jimny part and labour quote before booking.",
+        "q": "Swastik Fabs Bengaluru",
+        "web": "https://swastikfabs.in/4x4-accessories-store-bangalore/",
+        "checked": "2026-11-20"
+      },
+      {
+        "country": "IN",
+        "name": "Autosmith India — Windbooster fitting contact",
+        "city": "Mandi, Himachal Pradesh",
+        "region": "Himachal Pradesh",
+        "tag": "Product fitting partner · enquire first",
+        "type": "unverified",
+        "role": "product-fitting-contact",
+        "desc": "Windbooster lists this Mandi business as a fitting partner. This verifies a product-partner listing, not suspension or fabrication expertise. Confirm Jimny compatibility, the exact installation, warranty and booking directly.",
+        "q": "Autosmith India Nagchala Mandi Himachal Pradesh",
+        "web": "https://windbooster.in/partner-network/",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "IN",
+        "name": "Futurz 4x4 — Mumbai workshop",
+        "city": "Andheri West, Mumbai",
+        "region": "Maharashtra",
+        "tag": "Accessory installation workshop",
+        "type": "verified",
+        "role": "installer",
+        "desc": "The business publishes Jimny modification and fitment services in Mumbai. Ask for a written parts-and-labour quote, model compatibility, alignment needs and legal-use checks before booking.",
+        "q": "Futurz 4x4 Andheri West Mumbai",
+        "web": "https://futurz4x4.in/pages/contact",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "MX",
+        "name": "Calidad y Servicio Automotriz",
+        "city": "Mexico City",
+        "region": "CDMX",
+        "tag": "Accessory sales & installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "Publishes Jimny accessories and installation services at its Mexico City business. Confirm body style, wiring, current address, available products and the complete fitted price before travelling.",
+        "q": "Calidad y Servicio Automotriz Anaxagoras 329 Mexico City",
+        "web": "https://calidadyservicio.com/",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "GB",
+        "name": "STREET TRACK LIFE — Cheshire fitting",
+        "city": "Holmes Chapel",
+        "region": "Cheshire",
+        "tag": "Jimny accessory fitting",
+        "type": "verified",
+        "role": "installer",
+        "desc": "The company publishes Jimny parts supply and fitting, with its showroom in Holmes Chapel. Contact it for an appointment and a model-specific quote; workshop availability and certification are not guaranteed by this listing.",
+        "q": "Street Track Life Manor Point Holmes Chapel",
+        "web": "https://jimnystyle.com/pages/contact",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "ID",
+        "name": "Suzuki Indonesia dealer locator",
+        "city": "Jakarta, Surabaya & regional centres",
+        "region": "Nationwide",
+        "tag": "Dealer / accessory support",
+        "type": "service",
+        "directory": true,
+        "desc": "Official dealer directory for genuine accessory and service enquiries. Not a verified custom-modification workshop list.",
+        "web": "https://www.suzuki.co.id/dealer",
+        "checked": "2026-10-21"
+      },
+      {
+        "country": "BR",
+        "name": "Suzuki Brazil dealer & service directory",
+        "city": "Brazil-wide",
+        "region": "Nationwide",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "directory": true,
+        "desc": "Official parts, service and warranty contacts. Some locations provide service only. Confirm Sierra compatibility and aftermarket fitting separately.",
+        "web": "https://www.suzukiveiculos.com.br/concessionarias/",
+        "checked": "2026-10-21"
+      },
+      {
+        "country": "JP",
+        "name": "DAMD purchasing & fitting guidance",
+        "city": "Japan",
+        "region": "Dealer / workshop referrals",
+        "tag": "Manufacturer fitting guidance",
+        "directory": true,
+        "desc": "Manufacturer explains ordering, painting and shop installation. Ask DAMD or the chosen shop to confirm kit and workshop support before booking.",
+        "web": "https://www.damd.co.jp/howto/",
+        "checked": "2026-10-21"
+      },
+      {
+        "country": "GB",
+        "name": "ARB UK fitting centres",
+        "city": "Dudley & Bristol",
+        "region": "West Midlands & South West",
+        "tag": "4×4 accessory installation",
+        "directory": true,
+        "desc": "Published accessory-installation service at two centres. Contact them with your Jimny model and chosen part; Jimny fitment and availability must be confirmed before booking.",
+        "web": "https://www.arb4x4.co.uk/services/fitting"
+      },
+      {
+        "country": "NZ",
+        "name": "ARB New Zealand dealer locator",
+        "city": "Auckland, Christchurch & regional centres",
+        "region": "Nationwide",
+        "tag": "Equipment & installation enquiries",
+        "directory": true,
+        "desc": "Official stores and stockists across New Zealand. Ask the selected centre about current Jimny-compatible equipment and installation services.",
+        "web": "https://arb.co.nz/arb-dealer-locator/"
+      },
+      {
+        "country": "CL",
+        "name": "ARB Chile — installation enquiries",
+        "city": "Chile",
+        "region": "Local referral enquiries",
+        "tag": "Supplier referral · enquire first",
+        "type": "unverified",
+        "directory": true,
+        "desc": "Ask the local supplier to identify an installer for your exact Jimny kit. This is a referral contact, not a verified workshop listing.",
+        "web": "https://arbchile.com/contacto/"
+      },
+      {
+        "country": "IN",
+        "name": "Goyal Motors NEXA — Shimla Dhalli",
+        "city": "Shimla, Himachal Pradesh",
+        "region": "Himachal Pradesh",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "desc": "Official dealer and service support for genuine accessories, servicing and alignment. Not listed as an aftermarket modification specialist.",
+        "q": "Goyal Motors NEXA Shimla Dhalli",
+        "web": "https://www.nexaofshimladhalli.com/nexa-service"
+      },
+      {
+        "country": "IN",
+        "name": "Goyal Motors NEXA — Solan Deonghat",
+        "city": "Solan, Himachal Pradesh",
+        "region": "Himachal Pradesh",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "desc": "Local Jimny dealer and genuine-accessory starting point. Ask directly about service bookings and accessory installation; custom fabrication is not verified.",
+        "q": "Goyal Motors NEXA Solan Deonghat",
+        "web": "https://www.nexaofsolandeonghat.com/"
+      },
+      {
+        "country": "IN",
+        "name": "NEXA workshop locator",
+        "city": "Mandi, Kangra, Kullu & wider Himachal",
+        "region": "Himachal Pradesh",
+        "tag": "Official service directory",
+        "type": "service",
+        "directory": true,
+        "desc": "Use the official locator for current nearby authorised workshops. For aftermarket work, ask for evidence of similar Jimny builds and a written fitment plan.",
+        "web": "https://www.nexaexperience.com/service/workshop-locator/map-view"
+      },
+      {
+        "country": "AU",
+        "name": "Suzuki Australia dealer network",
+        "city": "Australia-wide",
+        "region": "Nationwide",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "directory": true,
+        "desc": "Find local genuine-accessory and service support. Ask the dealer whether it installs your chosen equipment; this is not a custom-fitter endorsement.",
+        "web": "https://www.suzuki.com.au/dealer/"
+      },
+      {
+        "country": "AU",
+        "name": "ARB Australia store & stockist network",
+        "city": "Sydney, Melbourne, Brisbane, Perth & more",
+        "region": "Nationwide",
+        "tag": "4×4 equipment & fitment enquiries",
+        "directory": true,
+        "desc": "Find a nearby store or stockist and ask about Jimny-specific equipment and installation. Confirm whether your chosen branch provides fitting and which body style the kit suits.",
+        "web": "https://www.arb.com.au/Locations"
+      },
+      {
+        "country": "ZA",
+        "name": "JimnyworX SA",
+        "city": "Brackenfell, Cape Town",
+        "region": "Western Cape",
+        "tag": "Jimny fitment centre",
+        "desc": "Jimny accessory sales, service and fitment centre. Confirm bookings and exact vehicle compatibility before travelling.",
+        "q": "Jimnyworx SA Brackenfell",
+        "web": "https://www.jimnyworxsa.co.za/about-us/"
+      },
+      {
+        "country": "ZA",
+        "name": "Des Sol fitment-centre directory",
+        "city": "Regional centres across South Africa",
+        "region": "Nationwide",
+        "tag": "Fitment network",
+        "directory": true,
+        "desc": "Manufacturer-published centres in Gauteng, Western Cape and other provinces. Contact your chosen centre to confirm current authorisation and Jimny experience.",
+        "web": "https://des-sol.co.za/fitment-centres/"
+      },
+      {
+        "country": "JP",
+        "name": "APIO Jimny pro shop",
+        "city": "Japan",
+        "region": "Pro-shop enquiries",
+        "tag": "Jimny specialist",
+        "directory": true,
+        "desc": "Contact the specialist directly about fitting and workshop bookings. Supply the chassis code; JB64 kei and JB74 wide-body parts differ.",
+        "web": "https://www.apio.jp/"
+      },
+      {
+        "country": "MX",
+        "name": "Suzuki Tepepan",
+        "city": "Mexico City",
+        "region": "Mexico City",
+        "tag": "Dealer / accessory support",
+        "type": "service",
+        "desc": "Local dealer with a published Jimny genuine-accessory range. Confirm installation and the correct body style with the dealer.",
+        "q": "Suzuki Tepepan Mexico City",
+        "web": "https://www.suzukitepepan.com/accesorios-originales-suzuki-jimny.html"
+      }
+    ]
+  },
+  "after": {
+    "supplierCount": 53,
+    "byCountry": {
+      "IN": 30,
+      "AU": 3,
+      "JP": 4,
+      "CL": 3,
+      "GB": 4,
+      "ZA": 3,
+      "NZ": 2,
+      "ID": 1,
+      "BR": 2,
+      "MX": 1
+    },
+    "suppliers": [
+      {
+        "id": "maruti",
+        "name": "Maruti Suzuki Genuine Accessories",
+        "coverage": "India",
+        "type": "official",
+        "tag": "Official accessories",
+        "desc": "OEM Jimny accessories with published part numbers and MRPs. Useful for mats, seat covers, visors, baskets and warranty-conscious upgrades.",
+        "web": "https://www.marutisuzuki.com/genuine-accessories/jimny-accessories",
+        "match": [
+          "marutisuzuki.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "autostylenn",
+        "name": "Auto Stylenn / Jimny 4x4 Products",
+        "coverage": "New Delhi · ships online",
+        "type": "specialist",
+        "tag": "Jimny specialist",
+        "desc": "Jimny-focused grilles, lights, bumpers, ladders, trim and cosmetic accessories. Confirm stock, finish and fitting before payment.",
+        "web": "https://jimny4x4product.com/",
+        "match": [
+          "jimny4x4product.com",
+          "autostylenn.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "bimbra",
+        "name": "Bimbra 4x4",
+        "coverage": "Gurugram · pan-India enquiries",
+        "type": "specialist",
+        "tag": "4x4 specialist",
+        "desc": "Jimny and off-road equipment including suspension, snorkels, racks, protection and recovery systems, with workshop fitting available.",
+        "web": "https://bimbra.in/",
+        "match": [
+          "bimbra.in",
+          "bimbra4x4.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "azad",
+        "name": "Azad 4x4",
+        "coverage": "Ghaziabad · online store",
+        "type": "specialist",
+        "tag": "4x4 manufacturer and store",
+        "desc": "Official online categories for Jimny body kits, bumpers, grilles, protection, snorkels, carriers, ladders, suspension and lights.",
+        "web": "https://azad4x4.com/Shop",
+        "match": [
+          "azad4x4.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "prad",
+        "name": "PRAD 4x4",
+        "coverage": "Bengaluru · ships online",
+        "type": "specialist",
+        "tag": "Fabricated 4x4 equipment",
+        "desc": "Indian-made Jimny roof racks, bumpers, rock sliders, snorkels and underbody protection with product-specific listings.",
+        "web": "https://shop.prad4x4.com/collections/maruti-suzuki-jimny",
+        "match": [
+          "prad4x4.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "essarr",
+        "name": "ESSARR 4x4 / Auto Tarun",
+        "coverage": "Bengaluru and Satara · pan-India",
+        "type": "specialist",
+        "tag": "Parts network",
+        "desc": "Gypsy and Jimny-oriented parts network. Ask the branch to confirm current Jimny stock, shipping and fitting support.",
+        "web": "https://www.autotarun.com/",
+        "match": [
+          "autotarun.com"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "motormode",
+        "name": "Motormode",
+        "coverage": "Mumbai · online enquiries",
+        "type": "specialist",
+        "tag": "Accessory retailer",
+        "desc": "Off-road and touring accessories with professional fitment support. Confirm the exact Jimny SKU before ordering.",
+        "web": "https://www.motormode.in/",
+        "match": [
+          "motormode.in"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon India",
+        "coverage": "India",
+        "type": "marketplace",
+        "tag": "Marketplace",
+        "desc": "Broad selection and easy delivery, but listings vary in quality. Check seller rating, return eligibility, dimensions and verified buyer photos.",
+        "web": "https://www.amazon.in/s?k=maruti+suzuki+jimny+accessories",
+        "match": [
+          "amazon.in"
+        ],
+        "country": "IN"
+      },
+      {
+        "id": "jeepclubin",
+        "country": "IN",
+        "name": "JeepClub",
+        "type": "specialist",
+        "role": "supplier-installer",
+        "coverage": "Peelamedu, Coimbatore · local workshop",
+        "tag": "Jimny equipment & installation",
+        "desc": "Publishes Jimny roof-rack fitting, off-road equipment and cabin accessory services. Confirm the exact part, body style and installed quote; regional service enquiries are not a shipping guarantee.",
+        "web": "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore",
+        "match": [
+          "jeepclub.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore"
+        ],
+        "city": "Coimbatore",
+        "region": "Tamil Nadu"
+      },
+      {
+        "id": "fibresmithin",
+        "country": "IN",
+        "name": "Fibre Smith",
+        "type": "specialist",
+        "role": "manufacturer",
+        "coverage": "Rathinapuri, Coimbatore · fabrication enquiries",
+        "tag": "Jimny ladder fabrication",
+        "desc": "The Coimbatore fabricator publishes a customised Jimny ladder. Confirm body style, mounting and the complete installation scope directly; delivery coverage is not established.",
+        "web": "https://www.fibresmith.co.in/latest-update/jimny/309",
+        "match": [
+          "fibresmith.co.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://www.fibresmith.co.in/latest-update/jimny/309",
+          "https://www.fibresmith.in/about-us.html"
+        ],
+        "city": "Coimbatore",
+        "region": "Tamil Nadu"
+      },
+      {
+        "id": "onyxin",
+        "country": "IN",
+        "name": "Onyx India 4x4",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Balanagar, Hyderabad · seller states pan-India delivery",
+        "tag": "Jimny carriers, sliders & lighting",
+        "desc": "The 4×4 division of Onyx Ceramic Car Care lists Jimny roof carriers, rock sliders and LED kits. Confirm the exact SKU, body style and delivery PIN code.",
+        "web": "https://onyxindia4x4.com/",
+        "match": [
+          "onyxindia4x4.com"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://onyxindia4x4.com/"
+        ],
+        "city": "Hyderabad",
+        "region": "Telangana"
+      },
+      {
+        "id": "carstylein",
+        "country": "IN",
+        "name": "Car Style",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Padivattom, Kochi · showroom",
+        "tag": "Jimny accessory enquiries",
+        "desc": "The showroom lists Jimny accessories alongside mats, phone holders and interior services. Request the Jimny-specific product and fitting details; individual part fitment and shipping are not confirmed.",
+        "web": "https://thecarstyle.in/",
+        "match": [
+          "thecarstyle.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://thecarstyle.in/",
+          "https://thecarstyle.in/contact.php"
+        ],
+        "city": "Kochi",
+        "region": "Kerala"
+      },
+      {
+        "id": "layeredwondersin",
+        "country": "IN",
+        "name": "Layered Wonders",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Kodur, Malappuram · online ordering",
+        "tag": "AT / MT storage & paired drink holders",
+        "desc": "LW Innovations offers separate manual and automatic Jimny console storage and a left/right dashboard cup-holder set. Confirm five-door mounting and delivery to your PIN code.",
+        "web": "https://www.layeredwonders.in/",
+        "match": [
+          "layeredwonders.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://www.layeredwonders.in/",
+          "https://www.layeredwonders.in/product/515e1bfc-06b9-442e-b27e-6d81083eb59c",
+          "https://www.layeredwonders.in/product/0ef43280-51ff-406e-9cc5-c56938485c80",
+          "https://www.layeredwonders.in/product/8d6194bb-581e-4365-b569-1fa73c470e51"
+        ],
+        "city": "Malappuram",
+        "region": "Kerala"
+      },
+      {
+        "id": "automodsin",
+        "country": "IN",
+        "name": "AutoMods",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Gharoli, New Delhi · seller states pan-India delivery",
+        "tag": "Jimny mats & centre armrest",
+        "desc": "Direct listings cover transmission-specific GFX floor mats and a centre armrest with storage. The armrest is an alternative centre-console product, not verified as a pair of folding seat-mounted arms.",
+        "web": "https://automods.in/vehicle/maruti-jimny/",
+        "match": [
+          "automods.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://automods.in/vehicle/maruti-jimny/",
+          "https://automods.in/contact-us/",
+          "https://automods.in/product/arm-rest-maruti-jimny/"
+        ],
+        "city": "New Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "ninexin",
+        "country": "IN",
+        "name": "NineX Car Accessories",
+        "type": "specialist",
+        "role": "online-supplier",
+        "coverage": "Online · seller states delivery across India",
+        "tag": "Alternative centre armrest",
+        "desc": "Lists a Jimny 2023–2026 hard-ply storage armrest. Physical shop location, body style and transmission fitment are unconfirmed; this is not a verified folding-armrest pair.",
+        "web": "https://www.ninexcaraccessories.in/products/maruti-suzuki-jimny2023-2026armrest-with-storage-premium-pu-leather-perfect-fit",
+        "match": [
+          "ninexcaraccessories.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://www.ninexcaraccessories.in/products/maruti-suzuki-jimny2023-2026armrest-with-storage-premium-pu-leather-perfect-fit",
+          "https://www.ninexcaraccessories.in/policies/contact-information",
+          "https://www.ninexcaraccessories.in/"
+        ]
+      },
+      {
+        "id": "eleboatin",
+        "country": "IN",
+        "name": "Eleboat / PatPat Trading",
+        "type": "specialist",
+        "role": "online-supplier",
+        "coverage": "Online · seller states India delivery; remote-area fees",
+        "tag": "AT console storage alternative",
+        "desc": "STHIRA console organiser listing specifies JB64W / JB74W automatic models. Indian five-door fitment is not confirmed. Seller contact identifies PatPat Trading; no local fitting service is established.",
+        "web": "https://eleboat.in/products/sthira%C2%AE-center-console-organizer-cup-holder-for-suzuki-jimny-2019-2020-2021-2022-2023-2024-2025-jb64w-jb74w-at-models-beside-the-low-range-gear-insert-in-gap-filler-cup-holder-with-anti-slip-pads",
+        "match": [
+          "eleboat.in"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://eleboat.in/products/sthira%C2%AE-center-console-organizer-cup-holder-for-suzuki-jimny-2019-2020-2021-2022-2023-2024-2025-jb64w-jb74w-at-models-beside-the-low-range-gear-insert-in-gap-filler-cup-holder-with-anti-slip-pads",
+          "https://eleboat.in/pages/contact-us"
+        ]
+      },
+      {
+        "id": "sandhuin",
+        "country": "IN",
+        "name": "Sandhu Autocare",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Fateh Nagar, New Delhi · seller states pan-India shipping",
+        "tag": "Lighting & recovery alternatives",
+        "desc": "The Jimny collection lists GPNE lighting and a universal recovery shackle. These are installation-dependent alternatives, not evidence of a Jimny-specific mounting kit or verified local fitting.",
+        "web": "https://sandhuautocare.com/collections/jimny",
+        "match": [
+          "sandhuautocare.com"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://sandhuautocare.com/collections/jimny"
+        ],
+        "city": "New Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "4xforzain",
+        "country": "IN",
+        "name": "4XFORZA / Craft Innovators",
+        "type": "specialist",
+        "role": "manufacturer",
+        "coverage": "Dwarka, New Delhi · ordering enquiries",
+        "tag": "Jimny door pockets & console trays",
+        "desc": "The maker lists Jimny door-handle pockets and different manual / automatic centre-storage trays. Confirm body style, chosen transmission version, stock and destination delivery.",
+        "web": "https://www.4xforza.com/category/accessories",
+        "match": [
+          "4xforza.com"
+        ],
+        "checked": "2026-12-11",
+        "sources": [
+          "https://www.4xforza.com/category/accessories",
+          "https://www.4xforza.com/",
+          "https://www.4xforza.com/product/centre-storage-trays",
+          "https://www.4xforza.com/product/door-handle-pockets"
+        ],
+        "city": "New Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "carzoein",
+        "country": "IN",
+        "name": "Carzoe",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Perinthalmanna · delivery across Kerala",
+        "tag": "Jimny floor mats",
+        "desc": "GFX Life Long mats have separate automatic and manual listings.",
+        "web": "https://carzoe.in/collections/maruti-suzuki-jimny",
+        "match": [
+          "carzoe.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://carzoe.in/pages/contact",
+          "https://carzoe.in/products/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-automatic-2023-onwards",
+          "https://carzoe.in/products/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-manual-2023-onwards"
+        ],
+        "city": "Perinthalmanna",
+        "region": "Kerala"
+      },
+      {
+        "id": "siplin",
+        "country": "IN",
+        "name": "SIPL Automotive",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Delhi corporate office · Sonipat manufacturing unit",
+        "tag": "Transmission-specific floor mats",
+        "desc": "DLM mats are listed separately for automatic and manual Jimnys.",
+        "web": "https://siplautomotives.com/collections/suzuki-jimny-accessories",
+        "match": [
+          "siplautomotives.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://siplautomotives.com/pages/sipl-contact-us",
+          "https://siplautomotives.com/products/tpe-floor-mats-for-suzuki-jimny-auto-2023-onwards",
+          "https://siplautomotives.com/products/tpe-floor-mats-for-suzuki-jimny-manual-2023-onwards"
+        ],
+        "city": "Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "nerdcartin",
+        "country": "IN",
+        "name": "Nerdcart",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Online · shipping across India",
+        "tag": "3D-printed cabin storage",
+        "desc": "Jimny door pockets and convertible cup-holder trays. Check the side and attachment points.",
+        "web": "https://nerdcart.in/collections/car-accessories",
+        "match": [
+          "nerdcart.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://nerdcart.in/policies/contact-information",
+          "https://nerdcart.in/products/suzuki-jimny-door-handle-pocket-set-of-2",
+          "https://nerdcart.in/products/suzuki-jimny-convertible-tray-with-cupholder"
+        ]
+      },
+      {
+        "id": "drivein",
+        "country": "IN",
+        "name": "DriveStylish",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Rama Road, Delhi · online",
+        "tag": "Jimny centre armrest",
+        "desc": "Centre armrest listing includes a delivery PIN-code checker.",
+        "web": "https://drivestylish.com/products/armrest-for-maruti-suzuki-jimny",
+        "match": [
+          "drivestylish.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://drivestylish.com/pages/contact",
+          "https://drivestylish.com/products/armrest-for-maruti-suzuki-jimny"
+        ],
+        "city": "Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "elpisin",
+        "country": "IN",
+        "name": "Elpis",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Okhla, New Delhi · pan-India delivery",
+        "tag": "Carmate phone and drink holders",
+        "desc": "Jimny-specific Carmate holders. Check mounting position and body compatibility.",
+        "web": "https://shopelpis.com/products/smartphone-holder-jimny-nz824",
+        "match": [
+          "shopelpis.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://shopelpis.com/collections/jimny-accessories",
+          "https://shopelpis.com/products/smartphone-holder-jimny-nz824",
+          "https://shopelpis.com/products/drink-holder-for-jimny-car-ac-drink-holder-beverages-holder-for-car"
+        ],
+        "city": "New Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "autoglamin",
+        "country": "IN",
+        "name": "AutoGlam",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Mayur Vihar, Delhi · online",
+        "tag": "Cabin and exterior accessories",
+        "desc": "Lists a black centre armrest for the Jimny, reference AGMSJ49AR.",
+        "web": "https://autoglam.in/collections/jimny",
+        "match": [
+          "autoglam.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://autoglam.in/pages/contact-us",
+          "https://autoglam.in/products/maruti-suzuki-jimny-armrest-color-black-agmsj49ar"
+        ],
+        "city": "Delhi",
+        "region": "Delhi"
+      },
+      {
+        "id": "nunkunin",
+        "country": "IN",
+        "name": "Nunkun 4x4",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Jodhpur warehouse · online",
+        "tag": "Five-door centre armrest",
+        "desc": "The seller explicitly identifies the five-door Jimny and both transmissions. Confirm availability.",
+        "web": "https://www.nunkun4x4.com/products/hand-rest-for-jimny",
+        "match": [
+          "nunkun4x4.com"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://www.nunkun4x4.com/policies/contact-information",
+          "https://www.nunkun4x4.com/products/hand-rest-for-jimny"
+        ],
+        "city": "Jodhpur",
+        "region": "Rajasthan"
+      },
+      {
+        "id": "garagein",
+        "country": "IN",
+        "name": "Garage100",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Hoskote · Bengaluru area",
+        "tag": "Jimny cabin trays and touring equipment",
+        "desc": "The catalogue lists a dashboard tray under Maruti Jimny.",
+        "web": "https://garage100.in/product-tag/maruti-jimny/",
+        "match": [
+          "garage100.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://garage100.in/contact/",
+          "https://garage100.in/product/dashboard-tray/"
+        ],
+        "city": "Hoskote",
+        "region": "Karnataka"
+      },
+      {
+        "id": "swastikin",
+        "country": "IN",
+        "name": "Swastik Fabs",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Bengaluru shop and workshop",
+        "tag": "4×4 equipment and fitting",
+        "desc": "Jimny Rocky front bumper and off-road accessories. Enquire about installation for the exact product.",
+        "web": "https://swastikfabs.in/suzuki-jimny-rocky-front-bumper",
+        "match": [
+          "swastikfabs.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://swastikfabs.in/4x4-accessories-store-bangalore/"
+        ],
+        "city": "Bengaluru",
+        "region": "Karnataka"
+      },
+      {
+        "id": "mafiain",
+        "country": "IN",
+        "name": "Mafia Spec",
+        "type": "specialist",
+        "role": "supplier",
+        "coverage": "Mulakuzha · shipping across India",
+        "tag": "Jimny snorkels and 4×4 accessories",
+        "desc": "Lists a Type-A Jimny snorkel and offers installation support for selected upgrades. Confirm the specific job.",
+        "web": "https://www.mafiaspec.in/product/snorkel-type-a-for-suzuki-jimny-no-drill-installation/",
+        "match": [
+          "mafiaspec.in"
+        ],
+        "checked": "2026-11-20",
+        "sources": [
+          "https://www.mafiaspec.in/home/"
+        ],
+        "city": "Mulakuzha",
+        "region": "Kerala"
+      },
+      {
+        "id": "armoro",
+        "country": "IN",
+        "name": "ARMORO",
+        "coverage": "Indore retail contact · online delivery across India",
+        "city": "Indore",
+        "region": "Madhya Pradesh",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "Canvas cabin storage & organisers",
+        "desc": "Jimny AT console organisers, seat-back storage and cabin accessories. The brand lists an Indore retail contact and Indian online delivery. Confirm branch stock, transmission and mounting; installation is not established by this listing.",
+        "web": "https://armoro.com/collections/suzuki-jimny-accessories",
+        "match": [
+          "armoro.com"
+        ],
+        "checked": "2026-11-13",
+        "sources": [
+          "https://armoro.com/pages/store-locator",
+          "https://armoro.com/products/jimny-center-console-organizer"
+        ]
+      },
+      {
+        "id": "futurz4x4",
+        "country": "IN",
+        "name": "Futurz 4x4",
+        "coverage": "Mumbai · online across India",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "Jimny accessories supplier",
+        "desc": "Jimny-specific suspension, protection, lighting and interior catalogue. The business also publishes Mumbai fitment services; request a separate installed quote and confirm road-use requirements.",
+        "web": "https://futurz4x4.in/pages/jimny-accessories",
+        "match": [
+          "futurz4x4.in"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "jimnyhype",
+        "country": "AU",
+        "name": "JimnyHype",
+        "coverage": "Brisbane-based · online only",
+        "type": "specialist",
+        "role": "online-supplier",
+        "tag": "Online Jimny accessories seller",
+        "desc": "Online Jimny accessories seller. Its contact page states there is no retail store or warehouse pickup; this listing does not offer installation. Confirm body style and destination delivery.",
+        "web": "https://jimnyhype.com/contact-us/",
+        "match": [
+          "jimnyhype.com"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "jaos",
+        "country": "JP",
+        "name": "JAOS",
+        "coverage": "Japan · manufacturer catalogue",
+        "type": "specialist",
+        "role": "manufacturer",
+        "tag": "Body equipment & suspension manufacturer",
+        "desc": "Manufacturer catalogue organised by chassis and product type. Match JB74 Sierra or JC74 Nomade rather than assuming JB64 kei parts fit; ordering and installation require separate confirmation.",
+        "web": "https://www.jaos.co.jp/product/type_search/jimny/bumper/",
+        "match": [
+          "jaos.co.jp"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "4x4engineering",
+        "country": "JP",
+        "name": "4x4 Engineering Service",
+        "coverage": "Japan · manufacturer & dealer enquiries",
+        "type": "specialist",
+        "role": "manufacturer",
+        "tag": "Wheel & suspension manufacturer",
+        "desc": "Vehicle matching separates Jimny, Jimny Sierra and Jimny Nomade. Check the exact chassis, wheel dimensions and suspension kit before ordering; this is a manufacturer resource, not a fitting booking.",
+        "web": "https://www.4x4es.co.jp/en/matching/",
+        "match": [
+          "4x4es.co.jp"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "tresmotorsports",
+        "country": "CL",
+        "name": "TresMotorSports",
+        "coverage": "Chile · online supplier",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "4×4 suspension & equipment supplier",
+        "desc": "Published Jimny equipment includes five-door suspension options. Confirm the precise kit, delivery and installer separately; the advertised future nationwide workshop network is not treated as an existing fitting service.",
+        "web": "https://tresmotorsports.cl/",
+        "match": [
+          "tresmotorsports.cl"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "streettracklife",
+        "country": "GB",
+        "name": "STREET TRACK LIFE / JIMNYSTYLE",
+        "coverage": "Holmes Chapel · UK & overseas delivery enquiries",
+        "type": "specialist",
+        "role": "supplier",
+        "tag": "Jimny parts & styling supplier",
+        "desc": "Jimny parts, wheels, suspension and styling catalogue. The company also publishes fitting services in Cheshire; check body style, installation scope and destination shipping separately.",
+        "web": "https://jimnystyle.com/pages/js-home",
+        "match": [
+          "jimnystyle.com",
+          "streettracklife.com"
+        ],
+        "checked": "2026-10-22"
+      },
+      {
+        "id": "stedi",
+        "country": "AU",
+        "name": "STEDI",
+        "coverage": "Australia · online & dealers",
+        "type": "specialist",
+        "tag": "Lighting manufacturer",
+        "desc": "Auxiliary lighting, wiring and vehicle-specific adaptors. Universal lamps require suitable mounts and local road-use checks.",
+        "web": "https://www.stedi.com.au/",
+        "match": [
+          "stedi.com.au"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "jimsa",
+        "country": "ZA",
+        "name": "JimSA",
+        "coverage": "South Africa · online",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Separate body-specific listings, local protection equipment and camping accessories. Confirm fitment and delivery with the seller.",
+        "web": "https://www.jimsa.co.za/",
+        "match": [
+          "jimsa.co.za"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "damd",
+        "country": "JP",
+        "name": "DAMD",
+        "coverage": "Japan · parts & dealer enquiries",
+        "type": "specialist",
+        "tag": "Body styling manufacturer",
+        "desc": "Sierra JB74 and Nomade JC74 styling ranges. Kits, painting and fitting are separate questions; do not substitute JB64 kei parts.",
+        "web": "https://www.damd.co.jp/products/suzuki/",
+        "match": [
+          "damd.co.jp"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "skinnyjim",
+        "country": "NZ",
+        "name": "Skinny Jim",
+        "coverage": "New Zealand · online",
+        "type": "specialist",
+        "tag": "Lightweight Jimny equipment",
+        "desc": "New Zealand-made racks and interior equipment, with model-specific products. Confirm body style, roof loads and destination shipping.",
+        "web": "https://www.skinny-jim.com/shop",
+        "match": [
+          "skinny-jim.com"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "suzukiid",
+        "country": "ID",
+        "name": "Suzuki Indonesia Genuine Accessories",
+        "coverage": "Indonesia · dealer network",
+        "type": "official",
+        "tag": "Official Jimny accessories",
+        "desc": "Published Jimny accessory part numbers and local dealer support. Request written body-style compatibility and a fitted quote.",
+        "web": "https://www.suzuki.co.id/aksesori/jimny",
+        "match": [
+          "suzuki.co.id"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "jimneiros",
+        "country": "BR",
+        "name": "Jimneiros Store",
+        "coverage": "Brazil · online",
+        "type": "specialist",
+        "tag": "Suzuki / Jimny parts seller",
+        "desc": "Parts for several Jimny generations. Many listings are for the older 1.3; only order after Sierra/chassis confirmation.",
+        "web": "https://www.jimneiros.com.br/",
+        "match": [
+          "jimneiros.com.br"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "buffalo4x4",
+        "country": "BR",
+        "name": "Buffalo 4x4",
+        "coverage": "Brazil · online",
+        "type": "specialist",
+        "tag": "Camping & Suzuki equipment",
+        "desc": "Published Suzuki equipment and camping products. Ask which Jimny generation each table, carrier or mount suits.",
+        "web": "https://www.buffalo4x4.com.br/",
+        "match": [
+          "buffalo4x4.com.br"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "arbuk",
+        "country": "GB",
+        "name": "ARB UK",
+        "coverage": "United Kingdom",
+        "type": "specialist",
+        "tag": "4×4 equipment & fitting enquiries",
+        "desc": "Equipment supplier with a published fitting service. Confirm that the precise kit is offered for your Jimny.",
+        "web": "https://www.arb4x4.co.uk/services/fitting",
+        "match": [
+          "arb4x4.co.uk"
+        ],
+        "checked": "2026-10-21"
+      },
+      {
+        "id": "ozjimny",
+        "country": "AU",
+        "name": "OZ Jimny",
+        "coverage": "Australia · online",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Separate three-door and Jimny XL ranges. Check the listing’s body style and shipping destination.",
+        "web": "https://ozjimny.com/",
+        "match": [
+          "ozjimny.com"
+        ]
+      },
+      {
+        "id": "apio",
+        "country": "JP",
+        "name": "APIO",
+        "coverage": "Japan · pro shop & parts",
+        "type": "specialist",
+        "tag": "Jimny specialist",
+        "desc": "Jimny parts and complete build ideas. Match the product to JB74, JB64 or JC74; these are not interchangeable.",
+        "web": "https://www.apio.jp/parts/",
+        "match": [
+          "apio.jp"
+        ]
+      },
+      {
+        "id": "dessol",
+        "country": "ZA",
+        "name": "Des Sol",
+        "coverage": "South Africa",
+        "type": "specialist",
+        "tag": "Parts & fitment network",
+        "desc": "Jimny equipment with a published regional fitment-centre directory.",
+        "web": "https://des-sol.co.za/",
+        "match": [
+          "des-sol.co.za"
+        ]
+      },
+      {
+        "id": "jimnyworx",
+        "country": "ZA",
+        "name": "JimnyworX SA",
+        "coverage": "Cape Town · South Africa",
+        "type": "specialist",
+        "tag": "Seller & fitment centre",
+        "desc": "Jimny accessories, online shop and fitting support. Ask for a written vehicle-specific quote.",
+        "web": "https://www.jimnyworxsa.co.za/",
+        "match": [
+          "jimnyworxsa.co.za"
+        ]
+      },
+      {
+        "id": "suzukimx",
+        "country": "MX",
+        "name": "Suzuki Mexico Store",
+        "coverage": "Mexico",
+        "type": "official",
+        "tag": "Official accessories",
+        "desc": "Start with the local official catalogue; confirm the exact Jimny version with the dealer.",
+        "web": "https://store.suzuki.com.mx/",
+        "match": [
+          "store.suzuki.com.mx"
+        ]
+      },
+      {
+        "id": "jimnystorecl",
+        "country": "CL",
+        "name": "Jimny Store Chile",
+        "coverage": "Santiago · Chile",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Jimny accessories and equipment. Confirm model, dimensions and delivery before ordering.",
+        "web": "https://jimnystore.cl/",
+        "match": [
+          "jimnystore.cl"
+        ]
+      },
+      {
+        "id": "arbchile",
+        "country": "CL",
+        "name": "ARB Chile",
+        "coverage": "Chile",
+        "type": "specialist",
+        "tag": "4×4 equipment seller",
+        "desc": "4×4 equipment and Jimny suspension options. Ask which local installer supports your exact kit.",
+        "web": "https://arbchile.com/",
+        "match": [
+          "arbchile.com"
+        ]
+      },
+      {
+        "id": "jimnybits",
+        "country": "GB",
+        "name": "Jimnybits",
+        "coverage": "United Kingdom · overseas delivery enquiries",
+        "type": "specialist",
+        "tag": "Suzuki parts specialist",
+        "desc": "Parts across several Suzuki generations. Choose current-generation Jimny products and confirm body-specific fitment.",
+        "web": "https://www.jimnybits.com/",
+        "match": [
+          "jimnybits.com"
+        ]
+      },
+      {
+        "id": "bigjimny",
+        "country": "GB",
+        "name": "BigJimny Shop",
+        "coverage": "United Kingdom",
+        "type": "specialist",
+        "tag": "Owner community & parts",
+        "desc": "Owner-led technical knowledge and a parts shop. Confirm the generation and part number.",
+        "web": "https://www.bigjimny.com/",
+        "match": [
+          "bigjimny.com"
+        ]
+      },
+      {
+        "id": "jimnynz",
+        "country": "NZ",
+        "name": "Jimny NZ",
+        "coverage": "Christchurch · New Zealand",
+        "type": "specialist",
+        "tag": "Jimny parts seller",
+        "desc": "Local Jimny accessories shop. Ask about delivery, installation and the exact three-door / five-door application.",
+        "web": "https://shop.jimny.co.nz/",
+        "match": [
+          "shop.jimny.co.nz"
+        ]
+      }
+    ],
+    "additionalFittingBusinesses": [
+      {
+        "name": "BigDaddy Customs",
+        "city": "Delhi NCR & Bengaluru",
+        "region": "Delhi NCR",
+        "tag": "Specialist builder",
+        "desc": "Full custom builds, wraps, interiors and accessory fitment for SUVs including the Jimny.",
+        "q": "BigDaddy Customs",
+        "web": "https://www.bigdaddycustoms.com",
+        "country": "IN"
+      },
+      {
+        "name": "Performance Auto",
+        "city": "Sector 2, Noida",
+        "region": "Delhi NCR",
+        "tag": "Published Jimny builder",
+        "desc": "Established custom workshop whose official site documents its Project Jimny+ build, including suspension, bumpers, wheels, rack and interior work.",
+        "q": "Performance Auto D 48 Sector 2 Noida",
+        "web": "https://www.performanceauto.in/",
+        "country": "IN"
+      },
+      {
+        "country": "MX",
+        "name": "Calidad y Servicio Automotriz",
+        "city": "Mexico City",
+        "region": "CDMX",
+        "tag": "Accessory sales & installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "Publishes Jimny accessories and installation services at its Mexico City business. Confirm body style, wiring, current address, available products and the complete fitted price before travelling.",
+        "q": "Calidad y Servicio Automotriz Anaxagoras 329 Mexico City",
+        "web": "https://calidadyservicio.com/",
+        "checked": "2026-10-22"
+      }
+    ],
+    "combinedDistinctBusinesses": 56,
+    "shops": [
+      {
+        "name": "Bimbra 4x4",
+        "city": "Udyog Vihar, Gurugram",
+        "region": "Delhi NCR",
+        "tag": "Verified specialist",
+        "desc": "ARB-authorised fitment centre for suspension, protection, racks, recovery gear, snorkels and expedition builds.",
+        "q": "Bimbra 4x4 Udyog Vihar Gurugram",
+        "web": "https://www.bimbra4x4.com",
+        "country": "IN"
+      },
+      {
+        "name": "Auto Stylenn / Jimny 4x4 Products",
+        "city": "Kalkaji, New Delhi",
+        "region": "Delhi NCR",
+        "tag": "Jimny specialist",
+        "desc": "Jimny-focused parts studio with grilles, lights, bumpers, ladders and cosmetic accessories; contact them to confirm workshop fitment.",
+        "q": "Auto Stylenn Kalkaji New Delhi",
+        "web": "https://jimny4x4product.com",
+        "country": "IN"
+      },
+      {
+        "name": "Azad 4x4",
+        "city": "Tronica City, Ghaziabad",
+        "region": "Delhi NCR",
+        "tag": "Verified 4x4 workshop",
+        "desc": "Official workshop and online store for Jimny bumpers, protection, grilles, snorkels, roof carriers, suspension and lighting.",
+        "q": "Azad 4x4 Tronica City Ghaziabad",
+        "web": "https://www.azad4x4.com",
+        "country": "IN"
+      },
+      {
+        "name": "BigDaddy Customs",
+        "city": "Delhi NCR & Bengaluru",
+        "region": "Delhi NCR",
+        "tag": "Specialist builder",
+        "desc": "Full custom builds, wraps, interiors and accessory fitment for SUVs including the Jimny.",
+        "q": "BigDaddy Customs",
+        "web": "https://www.bigdaddycustoms.com",
+        "country": "IN"
+      },
+      {
+        "name": "Motormode",
+        "city": "Mumbai, Maharashtra",
+        "tag": "Specialist builder",
+        "desc": "Accessory retail & professional fitment studio for off-road and touring gear.",
+        "q": "Motormode Mumbai",
+        "web": "https://www.motormode.in",
+        "country": "IN"
+      },
+      {
+        "name": "Red Dirt Offroad",
+        "city": "Bengaluru, Karnataka",
+        "tag": "Specialist builder",
+        "desc": "Off-road accessories, suspension work and trail prep for 4x4s.",
+        "q": "Red Dirt Offroad Bangalore",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "PRAD 4x4",
+        "city": "Bengaluru, Karnataka",
+        "tag": "Verified manufacturer",
+        "desc": "Designs and fits Jimny bumpers, roof racks, rock sliders, snorkels and underbody protection at its workshop.",
+        "q": "PRAD 4x4 Bengaluru",
+        "web": "https://shop.prad4x4.com/collections/maruti-suzuki-jimny",
+        "country": "IN"
+      },
+      {
+        "name": "ESSARR 4x4 / Auto Tarun",
+        "city": "Bengaluru & Satara",
+        "tag": "Verified parts network",
+        "desc": "Gypsy and Jimny parts network with Bengaluru-area branches, a Satara branch and pan-India ordering; confirm complex fitting by branch.",
+        "q": "ESSARR 4x4 Auto Tarun Kengeri Bengaluru",
+        "web": "https://www.autotarun.com",
+        "country": "IN"
+      },
+      {
+        "name": "AutoPsyche",
+        "city": "Delhi NCR",
+        "region": "Delhi NCR",
+        "tag": "Unverified — call first",
+        "desc": "Custom builds, wraps and accessory fitment studio known in the NCR modding scene.",
+        "q": "AutoPsyche Delhi NCR",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "SD Offroaders",
+        "city": "Jalandhar, Punjab",
+        "tag": "Unverified — call first",
+        "desc": "Gypsy and 4x4 build specialists — suspension, bumpers and expedition prep.",
+        "q": "SD Offroaders Jalandhar",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Performance Auto",
+        "city": "Sector 2, Noida",
+        "region": "Delhi NCR",
+        "tag": "Published Jimny builder",
+        "desc": "Established custom workshop whose official site documents its Project Jimny+ build, including suspension, bumpers, wheels, rack and interior work.",
+        "q": "Performance Auto D 48 Sector 2 Noida",
+        "web": "https://www.performanceauto.in/",
+        "country": "IN"
+      },
+      {
+        "name": "The Custom Garage",
+        "city": "Manesar, Gurugram",
+        "region": "Delhi NCR",
+        "tag": "Unverified — call first",
+        "desc": "General modification studio advertising wraps, PPF, audio and accessories. Confirm Jimny experience and exact fitting process before booking.",
+        "q": "The Custom Garage Manesar Gurugram",
+        "web": "https://thecustomgarage.in/",
+        "country": "IN"
+      },
+      {
+        "name": "Royal Car Shingar",
+        "city": "Gurugram",
+        "region": "Delhi NCR",
+        "tag": "Unverified — call first",
+        "desc": "Car-accessory and audio studio in Gurugram. Confirm Jimny-specific product compatibility and no-cut wiring before installation.",
+        "q": "Royal Car Shingar Gurugram",
+        "web": "https://royalcarshingar.online/",
+        "country": "IN"
+      },
+      {
+        "name": "Karol Bagh Auto Market",
+        "city": "New Delhi",
+        "region": "Delhi NCR",
+        "tag": "Accessories market",
+        "desc": "Delhi's classic accessories strip — dozens of shops for lights, racks, interiors; same-day fitment common.",
+        "q": "Karol Bagh car accessories market Delhi",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Ranigunj Auto Market",
+        "city": "Secunderabad, Hyderabad",
+        "tag": "Accessories market",
+        "desc": "Hyderabad's auto parts and accessories hub — compare several fitters in one walk.",
+        "q": "Ranigunj auto parts market Secunderabad",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Pudupet Auto Market",
+        "city": "Chennai, Tamil Nadu",
+        "tag": "Accessories market",
+        "desc": "Chennai's dense auto parts quarter — accessories, seat work, lighting and fabrication.",
+        "q": "Pudupet auto parts market Chennai",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "JC Road Accessories Row",
+        "city": "Bengaluru, Karnataka",
+        "tag": "Accessories market",
+        "desc": "Bengaluru's accessory street — audio, seat covers, racks and general fitment shops side by side.",
+        "q": "JC Road car accessories Bangalore",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "name": "Mallick Bazar",
+        "city": "Kolkata, West Bengal",
+        "tag": "Accessories market",
+        "desc": "Eastern India's biggest auto parts bazaar — parts sourcing and budget fitment.",
+        "q": "Mallick Bazar auto parts Kolkata",
+        "web": null,
+        "country": "IN"
+      },
+      {
+        "country": "IN",
+        "name": "JeepClub — Coimbatore workshop",
+        "city": "Coimbatore",
+        "region": "Tamil Nadu",
+        "tag": "Jimny equipment installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "First-party service page explicitly offers Jimny equipment and roof-rack fitting at Peelamedu. Confirm the exact work and quote before booking.",
+        "q": "JeepClub Peelamedu Coimbatore",
+        "web": "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore",
+        "checked": "2026-12-11",
+        "sources": [
+          "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore"
+        ]
+      },
+      {
+        "country": "IN",
+        "name": "Swastik Fabs workshop",
+        "city": "Bengaluru",
+        "region": "Karnataka",
+        "tag": "Accessory installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "Workshop advertises installation. Confirm the specific Jimny part and labour quote before booking.",
+        "q": "Swastik Fabs Bengaluru",
+        "web": "https://swastikfabs.in/4x4-accessories-store-bangalore/",
+        "checked": "2026-11-20"
+      },
+      {
+        "country": "IN",
+        "name": "Autosmith India — Windbooster fitting contact",
+        "city": "Mandi, Himachal Pradesh",
+        "region": "Himachal Pradesh",
+        "tag": "Product fitting partner · enquire first",
+        "type": "unverified",
+        "role": "product-fitting-contact",
+        "desc": "Windbooster lists this Mandi business as a fitting partner. This verifies a product-partner listing, not suspension or fabrication expertise. Confirm Jimny compatibility, the exact installation, warranty and booking directly.",
+        "q": "Autosmith India Nagchala Mandi Himachal Pradesh",
+        "web": "https://windbooster.in/partner-network/",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "IN",
+        "name": "Futurz 4x4 — Mumbai workshop",
+        "city": "Andheri West, Mumbai",
+        "region": "Maharashtra",
+        "tag": "Accessory installation workshop",
+        "type": "verified",
+        "role": "installer",
+        "desc": "The business publishes Jimny modification and fitment services in Mumbai. Ask for a written parts-and-labour quote, model compatibility, alignment needs and legal-use checks before booking.",
+        "q": "Futurz 4x4 Andheri West Mumbai",
+        "web": "https://futurz4x4.in/pages/contact",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "MX",
+        "name": "Calidad y Servicio Automotriz",
+        "city": "Mexico City",
+        "region": "CDMX",
+        "tag": "Accessory sales & installation",
+        "type": "verified",
+        "role": "installer",
+        "desc": "Publishes Jimny accessories and installation services at its Mexico City business. Confirm body style, wiring, current address, available products and the complete fitted price before travelling.",
+        "q": "Calidad y Servicio Automotriz Anaxagoras 329 Mexico City",
+        "web": "https://calidadyservicio.com/",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "GB",
+        "name": "STREET TRACK LIFE — Cheshire fitting",
+        "city": "Holmes Chapel",
+        "region": "Cheshire",
+        "tag": "Jimny accessory fitting",
+        "type": "verified",
+        "role": "installer",
+        "desc": "The company publishes Jimny parts supply and fitting, with its showroom in Holmes Chapel. Contact it for an appointment and a model-specific quote; workshop availability and certification are not guaranteed by this listing.",
+        "q": "Street Track Life Manor Point Holmes Chapel",
+        "web": "https://jimnystyle.com/pages/contact",
+        "checked": "2026-10-22"
+      },
+      {
+        "country": "ID",
+        "name": "Suzuki Indonesia dealer locator",
+        "city": "Jakarta, Surabaya & regional centres",
+        "region": "Nationwide",
+        "tag": "Dealer / accessory support",
+        "type": "service",
+        "directory": true,
+        "desc": "Official dealer directory for genuine accessory and service enquiries. Not a verified custom-modification workshop list.",
+        "web": "https://www.suzuki.co.id/dealer",
+        "checked": "2026-10-21"
+      },
+      {
+        "country": "BR",
+        "name": "Suzuki Brazil dealer & service directory",
+        "city": "Brazil-wide",
+        "region": "Nationwide",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "directory": true,
+        "desc": "Official parts, service and warranty contacts. Some locations provide service only. Confirm Sierra compatibility and aftermarket fitting separately.",
+        "web": "https://www.suzukiveiculos.com.br/concessionarias/",
+        "checked": "2026-10-21"
+      },
+      {
+        "country": "JP",
+        "name": "DAMD purchasing & fitting guidance",
+        "city": "Japan",
+        "region": "Dealer / workshop referrals",
+        "tag": "Manufacturer fitting guidance",
+        "directory": true,
+        "desc": "Manufacturer explains ordering, painting and shop installation. Ask DAMD or the chosen shop to confirm kit and workshop support before booking.",
+        "web": "https://www.damd.co.jp/howto/",
+        "checked": "2026-10-21"
+      },
+      {
+        "country": "GB",
+        "name": "ARB UK fitting centres",
+        "city": "Dudley & Bristol",
+        "region": "West Midlands & South West",
+        "tag": "4×4 accessory installation",
+        "directory": true,
+        "desc": "Published accessory-installation service at two centres. Contact them with your Jimny model and chosen part; Jimny fitment and availability must be confirmed before booking.",
+        "web": "https://www.arb4x4.co.uk/services/fitting"
+      },
+      {
+        "country": "NZ",
+        "name": "ARB New Zealand dealer locator",
+        "city": "Auckland, Christchurch & regional centres",
+        "region": "Nationwide",
+        "tag": "Equipment & installation enquiries",
+        "directory": true,
+        "desc": "Official stores and stockists across New Zealand. Ask the selected centre about current Jimny-compatible equipment and installation services.",
+        "web": "https://arb.co.nz/arb-dealer-locator/"
+      },
+      {
+        "country": "CL",
+        "name": "ARB Chile — installation enquiries",
+        "city": "Chile",
+        "region": "Local referral enquiries",
+        "tag": "Supplier referral · enquire first",
+        "type": "unverified",
+        "directory": true,
+        "desc": "Ask the local supplier to identify an installer for your exact Jimny kit. This is a referral contact, not a verified workshop listing.",
+        "web": "https://arbchile.com/contacto/"
+      },
+      {
+        "country": "IN",
+        "name": "Goyal Motors NEXA — Shimla Dhalli",
+        "city": "Shimla, Himachal Pradesh",
+        "region": "Himachal Pradesh",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "desc": "Official dealer and service support for genuine accessories, servicing and alignment. Not listed as an aftermarket modification specialist.",
+        "q": "Goyal Motors NEXA Shimla Dhalli",
+        "web": "https://www.nexaofshimladhalli.com/nexa-service"
+      },
+      {
+        "country": "IN",
+        "name": "Goyal Motors NEXA — Solan Deonghat",
+        "city": "Solan, Himachal Pradesh",
+        "region": "Himachal Pradesh",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "desc": "Local Jimny dealer and genuine-accessory starting point. Ask directly about service bookings and accessory installation; custom fabrication is not verified.",
+        "q": "Goyal Motors NEXA Solan Deonghat",
+        "web": "https://www.nexaofsolandeonghat.com/"
+      },
+      {
+        "country": "IN",
+        "name": "NEXA workshop locator",
+        "city": "Mandi, Kangra, Kullu & wider Himachal",
+        "region": "Himachal Pradesh",
+        "tag": "Official service directory",
+        "type": "service",
+        "directory": true,
+        "desc": "Use the official locator for current nearby authorised workshops. For aftermarket work, ask for evidence of similar Jimny builds and a written fitment plan.",
+        "web": "https://www.nexaexperience.com/service/workshop-locator/map-view"
+      },
+      {
+        "country": "AU",
+        "name": "Suzuki Australia dealer network",
+        "city": "Australia-wide",
+        "region": "Nationwide",
+        "tag": "Dealer / service support",
+        "type": "service",
+        "directory": true,
+        "desc": "Find local genuine-accessory and service support. Ask the dealer whether it installs your chosen equipment; this is not a custom-fitter endorsement.",
+        "web": "https://www.suzuki.com.au/dealer/"
+      },
+      {
+        "country": "AU",
+        "name": "ARB Australia store & stockist network",
+        "city": "Sydney, Melbourne, Brisbane, Perth & more",
+        "region": "Nationwide",
+        "tag": "4×4 equipment & fitment enquiries",
+        "directory": true,
+        "desc": "Find a nearby store or stockist and ask about Jimny-specific equipment and installation. Confirm whether your chosen branch provides fitting and which body style the kit suits.",
+        "web": "https://www.arb.com.au/Locations"
+      },
+      {
+        "country": "ZA",
+        "name": "JimnyworX SA",
+        "city": "Brackenfell, Cape Town",
+        "region": "Western Cape",
+        "tag": "Jimny fitment centre",
+        "desc": "Jimny accessory sales, service and fitment centre. Confirm bookings and exact vehicle compatibility before travelling.",
+        "q": "Jimnyworx SA Brackenfell",
+        "web": "https://www.jimnyworxsa.co.za/about-us/"
+      },
+      {
+        "country": "ZA",
+        "name": "Des Sol fitment-centre directory",
+        "city": "Regional centres across South Africa",
+        "region": "Nationwide",
+        "tag": "Fitment network",
+        "directory": true,
+        "desc": "Manufacturer-published centres in Gauteng, Western Cape and other provinces. Contact your chosen centre to confirm current authorisation and Jimny experience.",
+        "web": "https://des-sol.co.za/fitment-centres/"
+      },
+      {
+        "country": "JP",
+        "name": "APIO Jimny pro shop",
+        "city": "Japan",
+        "region": "Pro-shop enquiries",
+        "tag": "Jimny specialist",
+        "directory": true,
+        "desc": "Contact the specialist directly about fitting and workshop bookings. Supply the chassis code; JB64 kei and JB74 wide-body parts differ.",
+        "web": "https://www.apio.jp/"
+      },
+      {
+        "country": "MX",
+        "name": "Suzuki Tepepan",
+        "city": "Mexico City",
+        "region": "Mexico City",
+        "tag": "Dealer / accessory support",
+        "type": "service",
+        "desc": "Local dealer with a published Jimny genuine-accessory range. Confirm installation and the correct body style with the dealer.",
+        "q": "Suzuki Tepepan Mexico City",
+        "web": "https://www.suzukitepepan.com/accesorios-originales-suzuki-jimny.html"
+      }
+    ]
+  }
+}

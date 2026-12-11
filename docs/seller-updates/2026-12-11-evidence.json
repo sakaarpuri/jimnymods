@@ -1,0 +1,393 @@
+{
+  "checked": "2026-12-11",
+  "newBusinesses": [
+    {
+      "id": "jeepclubin",
+      "country": "IN",
+      "name": "JeepClub",
+      "type": "specialist",
+      "role": "supplier-installer",
+      "coverage": "Peelamedu, Coimbatore · local workshop",
+      "tag": "Jimny equipment & installation",
+      "desc": "Publishes Jimny roof-rack fitting, off-road equipment and cabin accessory services. Confirm the exact part, body style and installed quote; regional service enquiries are not a shipping guarantee.",
+      "web": "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore",
+      "match": [
+        "jeepclub.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore"
+      ],
+      "city": "Coimbatore",
+      "region": "Tamil Nadu"
+    },
+    {
+      "id": "fibresmithin",
+      "country": "IN",
+      "name": "Fibre Smith",
+      "type": "specialist",
+      "role": "manufacturer",
+      "coverage": "Rathinapuri, Coimbatore · fabrication enquiries",
+      "tag": "Jimny ladder fabrication",
+      "desc": "The Coimbatore fabricator publishes a customised Jimny ladder. Confirm body style, mounting and the complete installation scope directly; delivery coverage is not established.",
+      "web": "https://www.fibresmith.co.in/latest-update/jimny/309",
+      "match": [
+        "fibresmith.co.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://www.fibresmith.co.in/latest-update/jimny/309",
+        "https://www.fibresmith.in/about-us.html"
+      ],
+      "city": "Coimbatore",
+      "region": "Tamil Nadu"
+    },
+    {
+      "id": "onyxin",
+      "country": "IN",
+      "name": "Onyx India 4x4",
+      "type": "specialist",
+      "role": "supplier",
+      "coverage": "Balanagar, Hyderabad · seller states pan-India delivery",
+      "tag": "Jimny carriers, sliders & lighting",
+      "desc": "The 4×4 division of Onyx Ceramic Car Care lists Jimny roof carriers, rock sliders and LED kits. Confirm the exact SKU, body style and delivery PIN code.",
+      "web": "https://onyxindia4x4.com/",
+      "match": [
+        "onyxindia4x4.com"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://onyxindia4x4.com/"
+      ],
+      "city": "Hyderabad",
+      "region": "Telangana"
+    },
+    {
+      "id": "carstylein",
+      "country": "IN",
+      "name": "Car Style",
+      "type": "specialist",
+      "role": "supplier",
+      "coverage": "Padivattom, Kochi · showroom",
+      "tag": "Jimny accessory enquiries",
+      "desc": "The showroom lists Jimny accessories alongside mats, phone holders and interior services. Request the Jimny-specific product and fitting details; individual part fitment and shipping are not confirmed.",
+      "web": "https://thecarstyle.in/",
+      "match": [
+        "thecarstyle.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://thecarstyle.in/",
+        "https://thecarstyle.in/contact.php"
+      ],
+      "city": "Kochi",
+      "region": "Kerala"
+    },
+    {
+      "id": "layeredwondersin",
+      "country": "IN",
+      "name": "Layered Wonders",
+      "type": "specialist",
+      "role": "supplier",
+      "coverage": "Kodur, Malappuram · online ordering",
+      "tag": "AT / MT storage & paired drink holders",
+      "desc": "LW Innovations offers separate manual and automatic Jimny console storage and a left/right dashboard cup-holder set. Confirm five-door mounting and delivery to your PIN code.",
+      "web": "https://www.layeredwonders.in/",
+      "match": [
+        "layeredwonders.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://www.layeredwonders.in/",
+        "https://www.layeredwonders.in/product/515e1bfc-06b9-442e-b27e-6d81083eb59c",
+        "https://www.layeredwonders.in/product/0ef43280-51ff-406e-9cc5-c56938485c80",
+        "https://www.layeredwonders.in/product/8d6194bb-581e-4365-b569-1fa73c470e51"
+      ],
+      "city": "Malappuram",
+      "region": "Kerala"
+    },
+    {
+      "id": "automodsin",
+      "country": "IN",
+      "name": "AutoMods",
+      "type": "specialist",
+      "role": "supplier",
+      "coverage": "Gharoli, New Delhi · seller states pan-India delivery",
+      "tag": "Jimny mats & centre armrest",
+      "desc": "Direct listings cover transmission-specific GFX floor mats and a centre armrest with storage. The armrest is an alternative centre-console product, not verified as a pair of folding seat-mounted arms.",
+      "web": "https://automods.in/vehicle/maruti-jimny/",
+      "match": [
+        "automods.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://automods.in/vehicle/maruti-jimny/",
+        "https://automods.in/contact-us/",
+        "https://automods.in/product/arm-rest-maruti-jimny/"
+      ],
+      "city": "New Delhi",
+      "region": "Delhi"
+    },
+    {
+      "id": "ninexin",
+      "country": "IN",
+      "name": "NineX Car Accessories",
+      "type": "specialist",
+      "role": "online-supplier",
+      "coverage": "Online · seller states delivery across India",
+      "tag": "Alternative centre armrest",
+      "desc": "Lists a Jimny 2023–2026 hard-ply storage armrest. Physical shop location, body style and transmission fitment are unconfirmed; this is not a verified folding-armrest pair.",
+      "web": "https://www.ninexcaraccessories.in/products/maruti-suzuki-jimny2023-2026armrest-with-storage-premium-pu-leather-perfect-fit",
+      "match": [
+        "ninexcaraccessories.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://www.ninexcaraccessories.in/products/maruti-suzuki-jimny2023-2026armrest-with-storage-premium-pu-leather-perfect-fit",
+        "https://www.ninexcaraccessories.in/policies/contact-information",
+        "https://www.ninexcaraccessories.in/"
+      ]
+    },
+    {
+      "id": "eleboatin",
+      "country": "IN",
+      "name": "Eleboat / PatPat Trading",
+      "type": "specialist",
+      "role": "online-supplier",
+      "coverage": "Online · seller states India delivery; remote-area fees",
+      "tag": "AT console storage alternative",
+      "desc": "STHIRA console organiser listing specifies JB64W / JB74W automatic models. Indian five-door fitment is not confirmed. Seller contact identifies PatPat Trading; no local fitting service is established.",
+      "web": "https://eleboat.in/products/sthira%C2%AE-center-console-organizer-cup-holder-for-suzuki-jimny-2019-2020-2021-2022-2023-2024-2025-jb64w-jb74w-at-models-beside-the-low-range-gear-insert-in-gap-filler-cup-holder-with-anti-slip-pads",
+      "match": [
+        "eleboat.in"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://eleboat.in/products/sthira%C2%AE-center-console-organizer-cup-holder-for-suzuki-jimny-2019-2020-2021-2022-2023-2024-2025-jb64w-jb74w-at-models-beside-the-low-range-gear-insert-in-gap-filler-cup-holder-with-anti-slip-pads",
+        "https://eleboat.in/pages/contact-us"
+      ]
+    },
+    {
+      "id": "sandhuin",
+      "country": "IN",
+      "name": "Sandhu Autocare",
+      "type": "specialist",
+      "role": "supplier",
+      "coverage": "Fateh Nagar, New Delhi · seller states pan-India shipping",
+      "tag": "Lighting & recovery alternatives",
+      "desc": "The Jimny collection lists GPNE lighting and a universal recovery shackle. These are installation-dependent alternatives, not evidence of a Jimny-specific mounting kit or verified local fitting.",
+      "web": "https://sandhuautocare.com/collections/jimny",
+      "match": [
+        "sandhuautocare.com"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://sandhuautocare.com/collections/jimny"
+      ],
+      "city": "New Delhi",
+      "region": "Delhi"
+    },
+    {
+      "id": "4xforzain",
+      "country": "IN",
+      "name": "4XFORZA / Craft Innovators",
+      "type": "specialist",
+      "role": "manufacturer",
+      "coverage": "Dwarka, New Delhi · ordering enquiries",
+      "tag": "Jimny door pockets & console trays",
+      "desc": "The maker lists Jimny door-handle pockets and different manual / automatic centre-storage trays. Confirm body style, chosen transmission version, stock and destination delivery.",
+      "web": "https://www.4xforza.com/category/accessories",
+      "match": [
+        "4xforza.com"
+      ],
+      "checked": "2026-12-11",
+      "sources": [
+        "https://www.4xforza.com/category/accessories",
+        "https://www.4xforza.com/",
+        "https://www.4xforza.com/product/centre-storage-trays",
+        "https://www.4xforza.com/product/door-handle-pockets"
+      ],
+      "city": "New Delhi",
+      "region": "Delhi"
+    }
+  ],
+  "newProducts": [
+    {
+      "id": "market_lw_cup_pair",
+      "name": "Layered Wonders left/right dashboard drink-holder set — AT / MT",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Seller identifies manual and automatic Jimnys; two dashboard holders. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "Layered Wonders",
+      "url": "https://www.layeredwonders.in/product/8d6194bb-581e-4365-b569-1fa73c470e51",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Direct paired-holder listing. Alternative product; no exact 3D model. Check mounting position and bottle size."
+    },
+    {
+      "id": "market_lw_console_mt",
+      "name": "Layered Wonders gear-shifter storage — manual only",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Manual-transmission Jimny only; replaces the stock storage. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "Layered Wonders",
+      "url": "https://www.layeredwonders.in/product/515e1bfc-06b9-442e-b27e-6d81083eb59c",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Manual version kept separate from the automatic console. Includes a removable cup holder; confirm transmission before ordering."
+    },
+    {
+      "id": "market_lw_console_at",
+      "name": "Layered Wonders centre-console storage — automatic only",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Automatic-transmission Jimny only. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "Layered Wonders",
+      "url": "https://www.layeredwonders.in/product/0ef43280-51ff-406e-9cc5-c56938485c80",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Automatic version kept separate from manual storage. Listing includes phone, cup and card slots."
+    },
+    {
+      "id": "market_automods_armrest",
+      "name": "AutoMods Jimny centre armrest — storage alternative",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Listing identifies Maruti Suzuki Jimny; transmission is not specified. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "AutoMods",
+      "url": "https://automods.in/product/arm-rest-maruti-jimny/",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Centre-console armrest alternative with storage. Not verified as two folding seat-mounted armrests; confirm handbrake and shifter clearance."
+    },
+    {
+      "id": "market_automods_gfx_automatic",
+      "name": "GFX Life Long Jimny floor mats — automatic",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Seller specifies 2023-onward Jimny automatic transmission. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "AutoMods",
+      "url": "https://automods.in/product/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-automatic-2023-onwards/",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Direct all-weather TPV mat listing. Keep automatic and manual versions separate; confirm floor anchors and pedal clearance."
+    },
+    {
+      "id": "market_automods_gfx_manual",
+      "name": "GFX Life Long Jimny floor mats — manual",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Seller specifies 2023-onward Jimny manual transmission. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "AutoMods",
+      "url": "https://automods.in/product/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-manual-2023-onwards/",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Direct all-weather TPV mat listing. Keep automatic and manual versions separate; confirm floor anchors and pedal clearance."
+    },
+    {
+      "id": "market_ninex_armrest",
+      "name": "NineX Jimny storage armrest — centre-console alternative",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Title identifies Jimny 2023–2026; transmission is unspecified. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "NineX Car Accessories",
+      "url": "https://www.ninexcaraccessories.in/products/maruti-suzuki-jimny2023-2026armrest-with-storage-premium-pu-leather-perfect-fit",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Hard-ply storage armrest alternative. Not a pair of folding seat-mounted arms. Check clearance and replacement terms before ordering."
+    },
+    {
+      "id": "market_eleboat_sthira_at",
+      "name": "STHIRA Jimny AT console organiser — JB64W / JB74W alternative",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Seller specifies 2019–2025 JB64W / JB74W automatic models only. Confirm exact chassis; Indian five-door compatibility is unverified.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "Eleboat / PatPat Trading",
+      "url": "https://eleboat.in/products/sthira%C2%AE-center-console-organizer-cup-holder-for-suzuki-jimny-2019-2020-2021-2022-2023-2024-2025-jb64w-jb74w-at-models-beside-the-low-range-gear-insert-in-gap-filler-cup-holder-with-anti-slip-pads",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Alternative AT organiser; do not assume it fits the Indian five-door or manual Jimny. Seller lists remote-area delivery fees."
+    },
+    {
+      "id": "market_4xforza_door_pockets",
+      "name": "4XFORZA Jimny door-handle pockets",
+      "category": "Interior",
+      "visual": null,
+      "fitment": "Seller identifies Jimny door-handle pockets. Confirm body style, model year, mounting and destination delivery before ordering; five-door fitment is not explicitly established by the listing.",
+      "region": "India",
+      "countryCode": "IN",
+      "seller": "4XFORZA / Craft Innovators",
+      "url": "https://www.4xforza.com/product/door-handle-pockets",
+      "checked": "2026-12-11",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown",
+      "previewKind": "research-only",
+      "note": "Direct door-pocket product enquiry. Confirm front/rear door positions, number supplied and exact vehicle mounting."
+    }
+  ],
+  "newFittingRows": [
+    {
+      "country": "IN",
+      "name": "JeepClub — Coimbatore workshop",
+      "city": "Coimbatore",
+      "region": "Tamil Nadu",
+      "tag": "Jimny equipment installation",
+      "type": "verified",
+      "role": "installer",
+      "desc": "First-party service page explicitly offers Jimny equipment and roof-rack fitting at Peelamedu. Confirm the exact work and quote before booking.",
+      "q": "JeepClub Peelamedu Coimbatore",
+      "web": "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore",
+      "checked": "2026-12-11",
+      "sources": [
+        "https://jeepclub.in/service/4-4-accessories-shop-in-coimbatore"
+      ]
+    }
+  ],
+  "previouslyResearchedNotPrepared": [
+    "JeepClub",
+    "Layered Wonders",
+    "AutoMods",
+    "Onyx India 4x4",
+    "Car Style",
+    "NineX Car Accessories",
+    "Eleboat / PatPat Trading",
+    "Sandhu Autocare"
+  ],
+  "newlyDiscoveredThisRun": [
+    "Fibre Smith",
+    "4XFORZA / Craft Innovators"
+  ],
+  "note": "Ten new catalogue businesses; eight are earlier research leads rechecked today, not previously prepared catalogue additions. No business is counted twice for products, brands or fitting rows. Two are first-discovered this run, so the stricter newly-discovered-only weekly target has an eight-business shortfall."
+}
