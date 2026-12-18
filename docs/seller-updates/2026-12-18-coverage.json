@@ -1,0 +1,232 @@
+{
+  "checked": "2026-12-18",
+  "base": "44f08363f9763f424055d77722660acc8c9b38b1",
+  "method": "Compare the 11 December supplier and fitter inventory against the catalogue. Assign one listed base per supplier, using Bengaluru for ESSARR and Delhi for SIPL. Unassigned includes national, online and unclear locations. Addresses may be offices, warehouses or postal addresses and do not establish local service. Count shops separately, including dealer rows. Only the same three additional website-backed fitting businesses in the previous audit add to combined distinct counts. JLI counted once.",
+  "before": {
+    "supplierCount": 53,
+    "byCountry": {
+      "IN": 30,
+      "AU": 3,
+      "JP": 4,
+      "CL": 3,
+      "GB": 4,
+      "ZA": 3,
+      "NZ": 2,
+      "ID": 1,
+      "BR": 2,
+      "MX": 1
+    },
+    "byRegion": {
+      "IN / No local base assigned": 5,
+      "IN / Delhi": 8,
+      "IN / Haryana": 1,
+      "IN / Uttar Pradesh": 1,
+      "IN / Karnataka": 4,
+      "IN / Maharashtra": 2,
+      "IN / Tamil Nadu": 2,
+      "IN / Telangana": 1,
+      "IN / Kerala": 4,
+      "IN / Rajasthan": 1,
+      "IN / Madhya Pradesh": 1,
+      "AU / Brisbane (online)": 1,
+      "JP / No local base assigned": 4,
+      "CL / No local base assigned": 2,
+      "GB / Holmes Chapel": 1,
+      "AU / No local base assigned": 2,
+      "ZA / No local base assigned": 2,
+      "NZ / No local base assigned": 1,
+      "ID / No local base assigned": 1,
+      "BR / No local base assigned": 2,
+      "GB / No local base assigned": 3,
+      "ZA / Cape Town": 1,
+      "MX / No local base assigned": 1,
+      "CL / Santiago": 1,
+      "NZ / Christchurch": 1
+    },
+    "fittingRowsByCountry": {
+      "IN": 25,
+      "MX": 2,
+      "GB": 2,
+      "ID": 1,
+      "BR": 1,
+      "JP": 2,
+      "NZ": 1,
+      "CL": 1,
+      "AU": 2,
+      "ZA": 2
+    },
+    "combinedDistinctBusinesses": 56,
+    "productCount": 331,
+    "indiaProducts": 19
+  },
+  "after": {
+    "supplierCount": 63,
+    "byCountry": {
+      "IN": 40,
+      "AU": 3,
+      "JP": 4,
+      "CL": 3,
+      "GB": 4,
+      "ZA": 3,
+      "NZ": 2,
+      "ID": 1,
+      "BR": 2,
+      "MX": 1
+    },
+    "byRegion": {
+      "IN / No local base assigned": 5,
+      "IN / Delhi": 9,
+      "IN / Haryana": 2,
+      "IN / Uttar Pradesh": 2,
+      "IN / Karnataka": 6,
+      "IN / Maharashtra": 5,
+      "IN / Gujarat": 1,
+      "IN / Punjab": 1,
+      "IN / Tamil Nadu": 2,
+      "IN / Telangana": 1,
+      "IN / Kerala": 4,
+      "IN / Rajasthan": 1,
+      "IN / Madhya Pradesh": 1,
+      "AU / Brisbane (online)": 1,
+      "JP / No local base assigned": 4,
+      "CL / No local base assigned": 2,
+      "GB / Holmes Chapel": 1,
+      "AU / No local base assigned": 2,
+      "ZA / No local base assigned": 2,
+      "NZ / No local base assigned": 1,
+      "ID / No local base assigned": 1,
+      "BR / No local base assigned": 2,
+      "GB / No local base assigned": 3,
+      "ZA / Cape Town": 1,
+      "MX / No local base assigned": 1,
+      "CL / Santiago": 1,
+      "NZ / Christchurch": 1
+    },
+    "fittingRowsByCountry": {
+      "IN": 26,
+      "MX": 2,
+      "GB": 2,
+      "ID": 1,
+      "BR": 1,
+      "JP": 2,
+      "NZ": 1,
+      "CL": 1,
+      "AU": 2,
+      "ZA": 2
+    },
+    "combinedDistinctBusinesses": 66,
+    "productCount": 339,
+    "indiaProducts": 27
+  },
+  "added": [
+    {
+      "id": "route95in",
+      "name": "Route95",
+      "location": "Malad, Mumbai · domestic dispatch",
+      "shipping": "Domestic dispatch, PIN code unconfirmed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://route95moto.com/products/jimny"
+      ]
+    },
+    {
+      "id": "carsutrain",
+      "name": "Carsutra",
+      "location": "Surat · branches in Ahmedabad and Vadodara",
+      "shipping": "No coverage claimed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://www.carsutra.shop/maruti-suzuki/bimbra-arm-rest-for-maruti-suzuki-jimny",
+        "https://www.carsutra.shop/contact-us"
+      ]
+    },
+    {
+      "id": "pharaohin",
+      "name": "Pharaoh Automotive",
+      "location": "Victoria Layout, Bengaluru",
+      "shipping": "No coverage claimed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://pharaohautomotive.com/collections/maruti-suzuki-car-floor-mats/products/maruti-suzuki-jimny-car-floor-mats",
+        "https://pharaohautomotive.com/pages/contact-us"
+      ]
+    },
+    {
+      "id": "galioin",
+      "name": "Galio India",
+      "location": "Kundli, Sonipat",
+      "shipping": "No coverage claimed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://galioindia.com/collections/car-accessories/products/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-automatic-2023-onwards",
+        "https://galioindia.com/collections/maruti-suzuki-jimmy-car-accessories/products/gfx-life-long-car-floor-mats-for-maruti-suzuki-jimny-manual-2023-onwards",
+        "https://galioindia.com/policies/contact-information"
+      ]
+    },
+    {
+      "id": "discovererin",
+      "name": "Discoverer Automotive",
+      "location": "Talegaon MIDC, Pune district · India shipping",
+      "shipping": "India for floor mats",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://discovererautomotive.com/products/floormats-jimny",
+        "https://discovererautomotive.com/pages/privacy-policy"
+      ]
+    },
+    {
+      "id": "rideofrenzyin",
+      "name": "RideoFrenzy",
+      "location": "Bijwasan, Delhi",
+      "shipping": "No coverage claimed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://rideofrenzy.com/maruti-jimny-armrest-console-11744.html"
+      ]
+    },
+    {
+      "id": "arcsuspensionin",
+      "name": "ARC Suspension",
+      "location": "Ichalkaranji, Kolhapur district",
+      "shipping": "No coverage claimed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://www.arcsuspension.in/maruti-suzuki/jimny/maruti-suzuki-jimny/maruti-suzuki-jimny-arc-suspension-upgrade-kit-front-rear-shock-absorbers-front-rear-coil-springs-bolt-on-replacement-front-rear-shocks",
+        "https://www.arcsuspension.in/contact",
+        "https://www.arcsuspension.in/blog/arc-suspension-dealership/arc-suspension-dealer-fitment-centre-in-india"
+      ]
+    },
+    {
+      "id": "lotexin",
+      "name": "Lotex Auto",
+      "location": "Ludhiana, Punjab",
+      "shipping": "No coverage claimed",
+      "fitting": "No local installation claimed",
+      "sources": [
+        "https://www.lotexauto.com/bumper-guard.html"
+      ]
+    },
+    {
+      "id": "silverautomobilein",
+      "name": "Silver Automobile",
+      "location": "Bengaluru · ships across India",
+      "shipping": "India",
+      "fitting": "Supply only",
+      "sources": [
+        "https://silverautomobile.com/4x4-suspension/maruti-jimny",
+        "https://silverautomobile.com/terms"
+      ]
+    },
+    {
+      "id": "jlimodsin",
+      "name": "JLI Modifications",
+      "location": "Indirapuram, Ghaziabad · ships across India",
+      "shipping": "India",
+      "fitting": "Indirapuram workshop, own sales",
+      "sources": [
+        "https://jlimodifications.com/collections/suzuki-jimny-accessories",
+        "https://jlimodifications.com/pages/contact"
+      ]
+    }
+  ]
+}
