@@ -1,0 +1,342 @@
+{
+  "checked": "2026-12-25",
+  "base": "6197d75f4c048cb2de6de9a394639a89461b8fc2",
+  "method": "Use the site's uniqueStores rule and check for aliases across all previous businesses including fitters. Assign one documented base per supplier, with Bengaluru for ESSARR and Code6, Delhi for SIPL and the Jaipur store for Elegant. No local base assigned includes national and online sellers. This is a count of listed bases, not walk-in availability. Additional branches and shipping are separate. Workshop rows include service contacts. Only the same three additional website-backed fitting businesses as the last audit add to the combined count. Autostarke and Lamda each count once.",
+  "before": {
+    "supplierCount": 63,
+    "byCountry": {
+      "IN": 40,
+      "AU": 3,
+      "JP": 4,
+      "CL": 3,
+      "GB": 4,
+      "ZA": 3,
+      "NZ": 2,
+      "ID": 1,
+      "BR": 2,
+      "MX": 1
+    },
+    "byRegion": {
+      "IN / No local base assigned": 5,
+      "IN / Delhi": 9,
+      "IN / Haryana": 2,
+      "IN / Uttar Pradesh": 2,
+      "IN / Karnataka": 6,
+      "IN / Maharashtra": 5,
+      "IN / Gujarat": 1,
+      "IN / Punjab": 1,
+      "IN / Tamil Nadu": 2,
+      "IN / Telangana": 1,
+      "IN / Kerala": 4,
+      "IN / Rajasthan": 1,
+      "IN / Madhya Pradesh": 1,
+      "AU / Brisbane (online)": 1,
+      "JP / No local base assigned": 4,
+      "CL / No local base assigned": 2,
+      "GB / Holmes Chapel": 1,
+      "AU / No local base assigned": 2,
+      "ZA / No local base assigned": 2,
+      "NZ / No local base assigned": 1,
+      "ID / No local base assigned": 1,
+      "BR / No local base assigned": 2,
+      "GB / No local base assigned": 3,
+      "ZA / Cape Town": 1,
+      "MX / No local base assigned": 1,
+      "CL / Santiago": 1,
+      "NZ / Christchurch": 1
+    },
+    "fittingRowsByCountry": {
+      "IN": 26,
+      "MX": 2,
+      "GB": 2,
+      "ID": 1,
+      "BR": 1,
+      "JP": 2,
+      "NZ": 1,
+      "CL": 1,
+      "AU": 2,
+      "ZA": 2
+    },
+    "combinedDistinctBusinesses": 66,
+    "productCount": 339,
+    "indiaProducts": 27
+  },
+  "after": {
+    "supplierCount": 74,
+    "byCountry": {
+      "IN": 51,
+      "AU": 3,
+      "JP": 4,
+      "CL": 3,
+      "GB": 4,
+      "ZA": 3,
+      "NZ": 2,
+      "ID": 1,
+      "BR": 2,
+      "MX": 1
+    },
+    "byRegion": {
+      "IN / No local base assigned": 5,
+      "IN / Delhi": 9,
+      "IN / Haryana": 3,
+      "IN / Uttar Pradesh": 2,
+      "IN / Karnataka": 8,
+      "IN / Maharashtra": 7,
+      "IN / Chandigarh": 1,
+      "IN / Rajasthan": 2,
+      "IN / Goa": 1,
+      "IN / Kerala": 6,
+      "IN / Gujarat": 2,
+      "IN / Punjab": 1,
+      "IN / Tamil Nadu": 2,
+      "IN / Telangana": 1,
+      "IN / Madhya Pradesh": 1,
+      "AU / Brisbane (online)": 1,
+      "JP / No local base assigned": 4,
+      "CL / No local base assigned": 2,
+      "GB / Holmes Chapel": 1,
+      "AU / No local base assigned": 2,
+      "ZA / No local base assigned": 2,
+      "NZ / No local base assigned": 1,
+      "ID / No local base assigned": 1,
+      "BR / No local base assigned": 2,
+      "GB / No local base assigned": 3,
+      "ZA / Cape Town": 1,
+      "MX / No local base assigned": 1,
+      "CL / Santiago": 1,
+      "NZ / Christchurch": 1
+    },
+    "fittingRowsByCountry": {
+      "IN": 28,
+      "MX": 2,
+      "GB": 2,
+      "ID": 1,
+      "BR": 1,
+      "JP": 2,
+      "NZ": 1,
+      "CL": 1,
+      "AU": 2,
+      "ZA": 2
+    },
+    "combinedDistinctBusinesses": 77,
+    "productCount": 348,
+    "indiaProducts": 36
+  },
+  "added": [
+    {
+      "id": "omcarin",
+      "name": "Om Car Accessories",
+      "city": "Chandigarh",
+      "region": "Chandigarh",
+      "additionalLocations": null,
+      "shipping": "No shipping claim",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://omcaraccessories.com/maruti_jimny_seat_covers.html",
+        "https://omcaraccessories.com/contact.html"
+      ]
+    },
+    {
+      "id": "code6in",
+      "name": "Code6 Racing",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "additionalLocations": "Sahibzada Ajit Singh Nagar (Mohali), Punjab and Tathawade, Pune district, Maharashtra. Confirm local stock.",
+      "shipping": "No shipping claim",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://code6.racing/product/jimny-door-handle-storage",
+        "https://code6.racing/locations",
+        "https://code6.racing/product/jimny-passenger-side-storage-drink-holder",
+        "https://code6.racing/product/ram-mobile-mount-suzuki-jimny"
+      ]
+    },
+    {
+      "id": "ozoneplusin",
+      "name": "Ozone Plus",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "additionalLocations": null,
+      "shipping": "India",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://ozone-plus.in/product/maruti-suzuki-jimny-luxurious-7d-car-mats-in-8-color-options/",
+        "https://ozone-plus.in/shipping-policy/"
+      ]
+    },
+    {
+      "id": "elegantretailin",
+      "name": "Elegant Auto Retail",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "additionalLocations": null,
+      "shipping": "No shipping claim",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://elegantautoretail.com/products/7d-car-floor-mats-for-maruti-jimny",
+        "https://elegantautoretail.com/pages/car-accessories-shop-in-jaipur",
+        "https://elegantautoretail.com/collections/maruti-jimny-car-accessories"
+      ]
+    },
+    {
+      "id": "regnexin",
+      "name": "Regnex Customz",
+      "city": "Raia",
+      "region": "Goa",
+      "additionalLocations": null,
+      "shipping": "No shipping claim",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://regnexcustomz.in/shop",
+        "https://regnex.in/",
+        "https://regnexcustomz.in/product/jimny-basic-armrest-1"
+      ]
+    },
+    {
+      "id": "shopformein",
+      "name": "ShopForMe",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "additionalLocations": null,
+      "shipping": "India",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://shopforme.in/products/maruti-suzuki-jimny-armrest-color-black-agmsj49ar",
+        "https://shopforme.in/contact",
+        "https://shopforme.in/products/maruti-suzuki-jimny-roof-rack-agsu1027rr"
+      ]
+    },
+    {
+      "id": "rawtorquein",
+      "name": "Rawtorque",
+      "city": "Mezhuveli",
+      "region": "Kerala",
+      "additionalLocations": null,
+      "shipping": "India",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://rawtorque.in/products/tein-street-advance-z4-coilovers-maruti-suzuki-jimny-5-door",
+        "https://rawtorque.in/policies/shipping-policy"
+      ]
+    },
+    {
+      "id": "autostarkein",
+      "name": "Autostarke",
+      "city": "Thrissur",
+      "region": "Kerala",
+      "additionalLocations": null,
+      "shipping": "No shipping claim",
+      "fitting": "Jimny lighting work shown in the workshop gallery. Confirm scope before booking.",
+      "sources": [
+        "https://www.autostarke.com/gallery/details/maruti-jimny-led-fog-lamp-drl-g-wagon-tail-light",
+        "https://www.autostarke.com/contact-us",
+        "https://www.autostarke.com/gallery/details/maruti-jimny-accessories-kerala"
+      ]
+    },
+    {
+      "id": "highnessin",
+      "name": "Highness Motors",
+      "city": "Ahmedabad",
+      "region": "Gujarat",
+      "additionalLocations": null,
+      "shipping": "India",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://highnessmotors.in/car-parts/maruti-suzuki-jimny",
+        "https://highnessmotors.in/about-us/"
+      ]
+    },
+    {
+      "id": "lamdain",
+      "name": "Lamda Components",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "additionalLocations": null,
+      "shipping": "No shipping claim",
+      "fitting": "Differential locker installation at the Bengaluru facility.",
+      "sources": [
+        "https://visitus.lamdacomponents.com/"
+      ]
+    },
+    {
+      "id": "adventurexin",
+      "name": "AdventureX4x4",
+      "city": "Faridabad",
+      "region": "Haryana",
+      "additionalLocations": null,
+      "shipping": "India",
+      "fitting": "No fitting claim",
+      "sources": [
+        "https://www.adventurex4x4.com/vehicles/suzuki-jimny",
+        "https://www.adventurex4x4.com/about"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "market_code6_door",
+      "seller": "Code6 Racing",
+      "url": "https://code6.racing/product/jimny-door-handle-storage",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown"
+    },
+    {
+      "id": "market_code6_drink",
+      "seller": "Code6 Racing",
+      "url": "https://code6.racing/product/jimny-passenger-side-storage-drink-holder",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown"
+    },
+    {
+      "id": "market_code6_phone",
+      "seller": "Code6 Racing",
+      "url": "https://code6.racing/product/ram-mobile-mount-suzuki-jimny",
+      "bodyStyles": [],
+      "stockAtCheck": "available"
+    },
+    {
+      "id": "market_ozone_jimny_7d",
+      "seller": "Ozone Plus",
+      "url": "https://ozone-plus.in/product/maruti-suzuki-jimny-luxurious-7d-car-mats-in-8-color-options/",
+      "bodyStyles": [],
+      "stockAtCheck": "available"
+    },
+    {
+      "id": "market_elegant_jimny_7d",
+      "seller": "Elegant Auto Retail",
+      "url": "https://elegantautoretail.com/products/7d-car-floor-mats-for-maruti-jimny",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown"
+    },
+    {
+      "id": "market_regnex_armrest",
+      "seller": "Regnex Customz",
+      "url": "https://regnexcustomz.in/product/jimny-basic-armrest-1",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown"
+    },
+    {
+      "id": "market_shopforme_armrest",
+      "seller": "ShopForMe",
+      "url": "https://shopforme.in/products/maruti-suzuki-jimny-armrest-color-black-agmsj49ar",
+      "bodyStyles": [],
+      "stockAtCheck": "available"
+    },
+    {
+      "id": "market_rawtorque_tein",
+      "seller": "Rawtorque",
+      "url": "https://rawtorque.in/products/tein-street-advance-z4-coilovers-maruti-suzuki-jimny-5-door",
+      "bodyStyles": [
+        "5door"
+      ],
+      "stockAtCheck": "unknown"
+    },
+    {
+      "id": "market_armoro_jimny_rear",
+      "seller": "ARMORO",
+      "url": "https://armoro.com/products/jimny-rear-seat-organizer",
+      "bodyStyles": [],
+      "stockAtCheck": "unknown"
+    }
+  ]
+}
